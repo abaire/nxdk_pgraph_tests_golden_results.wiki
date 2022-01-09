@@ -1,25 +1,26 @@
-Results for Texture_format
+# Test suite Texture_format
+
+## TexFmt_A1R5G5B5.png
 ![TexFmt_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_A1R5G5B5.png)
-***
+## TexFmt_A4R4G4B4.png
 ![TexFmt_A4R4G4B4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_A4R4G4B4.png)
-***
+## TexFmt_A8B8G8R8.png
 ![TexFmt_A8B8G8R8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_A8B8G8R8.png)
-***
+## TexFmt_A8R8G8B8.png
 ![TexFmt_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_A8R8G8B8.png)
-***
+## TexFmt_B8G8R8A8.png
 ![TexFmt_B8G8R8A8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_B8G8R8A8.png)
-***
+## TexFmt_G8B8.png
 ![TexFmt_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_G8B8.png)
-***
+## TexFmt_R5G6B5.png
 ![TexFmt_R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R5G6B5.png)
-***
+## TexFmt_R8G8B8A8.png
 ![TexFmt_R8G8B8A8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R8G8B8A8.png)
-***
+## TexFmt_UYVY.png
 ![TexFmt_UYVY.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_UYVY.png)
-***
+## TexFmt_X1R5G5B5.png
 ![TexFmt_X1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_X1R5G5B5.png)
-***
+## TexFmt_X8R8G8B8.png
 ![TexFmt_X8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_X8R8G8B8.png)
-***
+## TexFmt_YUY2.png
 ![TexFmt_YUY2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_YUY2.png)
-***
