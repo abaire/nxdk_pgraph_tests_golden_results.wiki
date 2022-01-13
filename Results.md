@@ -1,5 +1,6 @@
 Results
 - [[2D_Lines|Results-2D_Lines]]
+- [[3D_primitive|Results-3D_primitive]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Front_face|Results-Front_face]]
 - [[Image_blit|Results-Image_blit]]
