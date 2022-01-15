@@ -1,0 +1,8 @@
+# Test suite Fog_vsh
+
+## AFF-exp-planar.png
+![AFF-exp-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh/AFF-exp-planar.png)
+## AFF-exp2-planar.png
+![AFF-exp2-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh/AFF-exp2-planar.png)
+## AFF-linear-planar.png
+![AFF-linear-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh/AFF-linear-planar.png)
