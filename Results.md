@@ -7,7 +7,6 @@ Results
 - [[Front_face|Results-Front_face]]
 - [[Image_blit|Results-Image_blit]]
 - [[Lighting_normals|Results-Lighting_normals]]
-- [[Material_Alpha|Results-Material_Alpha]]
 - [[Material_alpha|Results-Material_alpha]]
 - [[Material_color|Results-Material_color]]
 - [[Material_color_source|Results-Material_color_source]]
