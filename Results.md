@@ -3,6 +3,7 @@ Results
 - [[3D_primitive|Results-3D_primitive]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Fog|Results-Fog]]
+- [[Fog_inf_coord|Results-Fog_inf_coord]]
 - [[Fog_vsh|Results-Fog_vsh]]
 - [[Front_face|Results-Front_face]]
 - [[Image_blit|Results-Image_blit]]
