@@ -5,6 +5,7 @@ Results
 - [[Attrib_setter|Results-Attrib_setter]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Fog|Results-Fog]]
+- [[FogSh_set_FogW|Results-FogSh_set_FogW]]
 - [[Fog_inf_coord|Results-Fog_inf_coord]]
 - [[Fog_vsh|Results-Fog_vsh]]
 - [[Front_face|Results-Front_face]]
