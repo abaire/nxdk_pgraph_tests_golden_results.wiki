@@ -3,6 +3,7 @@ Results
 - [[3D_primitive|Results-3D_primitive]]
 - [[Attrib_carryover|Results-Attrib_carryover]]
 - [[Attrib_setter|Results-Attrib_setter]]
+- [[Combiner|Results-Combiner]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Fog|Results-Fog]]
 - [[FogSh_set_FogW|Results-FogSh_set_FogW]]
