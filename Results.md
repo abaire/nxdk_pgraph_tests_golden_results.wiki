@@ -19,6 +19,7 @@ Results
 - [[Material_color_source|Results-Material_color_source]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Texgen|Results-Texgen]]
+- [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_format|Results-Texture_format]]
