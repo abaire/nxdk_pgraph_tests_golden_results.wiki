@@ -18,6 +18,7 @@ Results
 - [[Material_alpha|Results-Material_alpha]]
 - [[Material_color|Results-Material_color]]
 - [[Material_color_source|Results-Material_color_source]]
+- [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Texgen|Results-Texgen]]
 - [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]
