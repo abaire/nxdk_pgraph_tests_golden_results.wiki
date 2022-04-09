@@ -4,6 +4,7 @@ Results
 - [[Attrib_carryover|Results-Attrib_carryover]]
 - [[Attrib_setter|Results-Attrib_setter]]
 - [[Clear|Results-Clear]]
+- [[Color_mask_blend|Results-Color_mask_blend]]
 - [[Color_zeta_overlap|Results-Color_zeta_overlap]]
 - [[Combiner|Results-Combiner]]
 - [[Depth_buffer|Results-Depth_buffer]]
