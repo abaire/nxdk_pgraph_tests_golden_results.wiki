@@ -1,5 +1,7 @@
 # Test suite Texture_Matrix
 
+## Arbitrary.png
+![Arbitrary.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_Matrix/Arbitrary.png)
 ## Double.png
 ![Double.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_Matrix/Double.png)
 ## Half.png
