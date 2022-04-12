@@ -28,6 +28,7 @@ Results
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_format|Results-Texture_format]]
 - [[Texture_render_target|Results-Texture_render_target]]
+- [[Texture_shadow_comparator|Results-Texture_shadow_comparator]]
 - [[Vertex_shader_independence_tests|Results-Vertex_shader_independence_tests]]
 - [[Vertex_shader_rounding_tests|Results-Vertex_shader_rounding_tests]]
 - [[Volume_texture|Results-Volume_texture]]
