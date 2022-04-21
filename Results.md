@@ -8,6 +8,7 @@ Results
 - [[Color_zeta_overlap|Results-Color_zeta_overlap]]
 - [[Combiner|Results-Combiner]]
 - [[Depth_buffer|Results-Depth_buffer]]
+- [[Depth_buffer_fixed_function|Results-Depth_buffer_fixed_function]]
 - [[Fog|Results-Fog]]
 - [[FogSh_set_FogW|Results-FogSh_set_FogW]]
 - [[Fog_coord_vec4|Results-Fog_coord_vec4]]
