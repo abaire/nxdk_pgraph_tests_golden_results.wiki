@@ -1,21 +1,21 @@
 # Test suite Texture_shadow_comparator
 
-## P16_0.00-200.00_100.00_A.png
-![P16_0.00-200.00_100.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_A.png)
-## P16_0.00-200.00_100.00_EQ.png
-![P16_0.00-200.00_100.00_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_EQ.png)
-## P16_0.00-200.00_100.00_GE.png
-![P16_0.00-200.00_100.00_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_GE.png)
-## P16_0.00-200.00_100.00_GT.png
-![P16_0.00-200.00_100.00_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_GT.png)
-## P16_0.00-200.00_100.00_LE.png
-![P16_0.00-200.00_100.00_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_LE.png)
-## P16_0.00-200.00_100.00_LT.png
-![P16_0.00-200.00_100.00_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_LT.png)
-## P16_0.00-200.00_100.00_N.png
-![P16_0.00-200.00_100.00_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_N.png)
-## P16_0.00-200.00_100.00_NE.png
-![P16_0.00-200.00_100.00_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_0.00-200.00_100.00_NE.png)
+## P16_-6.00-193.00_43.75_A.png
+![P16_-6.00-193.00_43.75_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_A.png)
+## P16_-6.00-193.00_43.75_EQ.png
+![P16_-6.00-193.00_43.75_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_EQ.png)
+## P16_-6.00-193.00_43.75_GE.png
+![P16_-6.00-193.00_43.75_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_GE.png)
+## P16_-6.00-193.00_43.75_GT.png
+![P16_-6.00-193.00_43.75_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_GT.png)
+## P16_-6.00-193.00_43.75_LE.png
+![P16_-6.00-193.00_43.75_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_LE.png)
+## P16_-6.00-193.00_43.75_LT.png
+![P16_-6.00-193.00_43.75_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_LT.png)
+## P16_-6.00-193.00_43.75_N.png
+![P16_-6.00-193.00_43.75_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_N.png)
+## P16_-6.00-193.00_43.75_NE.png
+![P16_-6.00-193.00_43.75_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_-6.00-193.00_43.75_NE.png)
 ## P16_10.00-20.00_15.00_A.png
 ![P16_10.00-20.00_15.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_10.00-20.00_15.00_A.png)
 ## P16_10.00-20.00_15.00_EQ.png
@@ -32,22 +32,22 @@
 ![P16_10.00-20.00_15.00_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_10.00-20.00_15.00_N.png)
 ## P16_10.00-20.00_15.00_NE.png
 ![P16_10.00-20.00_15.00_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16_10.00-20.00_15.00_NE.png)
-## P16f_0.00-200.00_100.00_A.png
-![P16f_0.00-200.00_100.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_A.png)
-## P16f_0.00-200.00_100.00_EQ.png
-![P16f_0.00-200.00_100.00_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_EQ.png)
-## P16f_0.00-200.00_100.00_GE.png
-![P16f_0.00-200.00_100.00_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_GE.png)
-## P16f_0.00-200.00_100.00_GT.png
-![P16f_0.00-200.00_100.00_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_GT.png)
-## P16f_0.00-200.00_100.00_LE.png
-![P16f_0.00-200.00_100.00_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_LE.png)
-## P16f_0.00-200.00_100.00_LT.png
-![P16f_0.00-200.00_100.00_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_LT.png)
-## P16f_0.00-200.00_100.00_N.png
-![P16f_0.00-200.00_100.00_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_N.png)
-## P16f_0.00-200.00_100.00_NE.png
-![P16f_0.00-200.00_100.00_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_0.00-200.00_100.00_NE.png)
+## P16f_-6.00-193.00_43.75_A.png
+![P16f_-6.00-193.00_43.75_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_A.png)
+## P16f_-6.00-193.00_43.75_EQ.png
+![P16f_-6.00-193.00_43.75_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_EQ.png)
+## P16f_-6.00-193.00_43.75_GE.png
+![P16f_-6.00-193.00_43.75_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_GE.png)
+## P16f_-6.00-193.00_43.75_GT.png
+![P16f_-6.00-193.00_43.75_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_GT.png)
+## P16f_-6.00-193.00_43.75_LE.png
+![P16f_-6.00-193.00_43.75_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_LE.png)
+## P16f_-6.00-193.00_43.75_LT.png
+![P16f_-6.00-193.00_43.75_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_LT.png)
+## P16f_-6.00-193.00_43.75_N.png
+![P16f_-6.00-193.00_43.75_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_N.png)
+## P16f_-6.00-193.00_43.75_NE.png
+![P16f_-6.00-193.00_43.75_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_-6.00-193.00_43.75_NE.png)
 ## P16f_10.00-20.00_15.00_A.png
 ![P16f_10.00-20.00_15.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_10.00-20.00_15.00_A.png)
 ## P16f_10.00-20.00_15.00_EQ.png
@@ -64,22 +64,22 @@
 ![P16f_10.00-20.00_15.00_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_10.00-20.00_15.00_N.png)
 ## P16f_10.00-20.00_15.00_NE.png
 ![P16f_10.00-20.00_15.00_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P16f_10.00-20.00_15.00_NE.png)
-## P24_0.00-200.00_100.00_A.png
-![P24_0.00-200.00_100.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_A.png)
-## P24_0.00-200.00_100.00_EQ.png
-![P24_0.00-200.00_100.00_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_EQ.png)
-## P24_0.00-200.00_100.00_GE.png
-![P24_0.00-200.00_100.00_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_GE.png)
-## P24_0.00-200.00_100.00_GT.png
-![P24_0.00-200.00_100.00_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_GT.png)
-## P24_0.00-200.00_100.00_LE.png
-![P24_0.00-200.00_100.00_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_LE.png)
-## P24_0.00-200.00_100.00_LT.png
-![P24_0.00-200.00_100.00_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_LT.png)
-## P24_0.00-200.00_100.00_N.png
-![P24_0.00-200.00_100.00_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_N.png)
-## P24_0.00-200.00_100.00_NE.png
-![P24_0.00-200.00_100.00_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_0.00-200.00_100.00_NE.png)
+## P24_-6.00-193.00_43.75_A.png
+![P24_-6.00-193.00_43.75_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_A.png)
+## P24_-6.00-193.00_43.75_EQ.png
+![P24_-6.00-193.00_43.75_EQ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_EQ.png)
+## P24_-6.00-193.00_43.75_GE.png
+![P24_-6.00-193.00_43.75_GE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_GE.png)
+## P24_-6.00-193.00_43.75_GT.png
+![P24_-6.00-193.00_43.75_GT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_GT.png)
+## P24_-6.00-193.00_43.75_LE.png
+![P24_-6.00-193.00_43.75_LE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_LE.png)
+## P24_-6.00-193.00_43.75_LT.png
+![P24_-6.00-193.00_43.75_LT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_LT.png)
+## P24_-6.00-193.00_43.75_N.png
+![P24_-6.00-193.00_43.75_N.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_N.png)
+## P24_-6.00-193.00_43.75_NE.png
+![P24_-6.00-193.00_43.75_NE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_-6.00-193.00_43.75_NE.png)
 ## P24_10.00-20.00_15.00_A.png
 ![P24_10.00-20.00_15.00_A.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_shadow_comparator/P24_10.00-20.00_15.00_A.png)
 ## P24_10.00-20.00_15.00_EQ.png
