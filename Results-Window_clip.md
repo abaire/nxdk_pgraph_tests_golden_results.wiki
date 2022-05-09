@@ -72,3 +72,7 @@
 ![I_x96y96_w64h64-x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Window_clip/I_x96y96_w64h64-x0y0_w0h0.png)
 ## I_x96y96_w64h64-x16y16_w8h8.png
 ![I_x96y96_w64h64-x16y16_w8h8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Window_clip/I_x96y96_w64h64-x16y16_w8h8.png)
+## sE_x60y60_w64h64-x0y0_w64h64.png
+![sE_x60y60_w64h64-x0y0_w64h64.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Window_clip/sE_x60y60_w64h64-x0y0_w64h64.png)
+## sI_x60y60_w64h64-x0y0_w64h64.png
+![sI_x60y60_w64h64-x0y0_w64h64.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Window_clip/sI_x60y60_w64h64-x0y0_w64h64.png)
