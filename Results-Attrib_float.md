@@ -1,0 +1,20 @@
+# Test suite Attrib_float
+
+## -1_1.png
+![-1_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-1_1.png)
+## -8_1.png
+![-8_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-8_1.png)
+## -INF_INF.png
+![-INF_INF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-INF_INF.png)
+## -Max_Max.png
+![-Max_Max.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-Max_Max.png)
+## -Min_Min.png
+![-Min_Min.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-Min_Min.png)
+## -NaNq_NaNq.png
+![-NaNq_NaNq.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-NaNq_NaNq.png)
+## -NaNs_NaNs.png
+![-NaNs_NaNs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/-NaNs_NaNs.png)
+## 0_1.png
+![0_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/0_1.png)
+## 0_8.png
+![0_8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Attrib_float/0_8.png)
