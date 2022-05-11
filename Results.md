@@ -32,6 +32,7 @@ Results
 - [[Texture_render_target|Results-Texture_render_target]]
 - [[Texture_render_update_in_place|Results-Texture_render_update_in_place]]
 - [[Texture_shadow_comparator|Results-Texture_shadow_comparator]]
+- [[Texture_signed_component_tests|Results-Texture_signed_component_tests]]
 - [[Vertex_shader_independence_tests|Results-Vertex_shader_independence_tests]]
 - [[Vertex_shader_rounding_tests|Results-Vertex_shader_rounding_tests]]
 - [[Volume_texture|Results-Volume_texture]]
