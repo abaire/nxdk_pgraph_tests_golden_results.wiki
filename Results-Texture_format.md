@@ -28,8 +28,6 @@
 ![TexFmt_B8G8R8A8_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_B8G8R8A8_L.png)
 ## TexFmt_DXT1.png
 ![TexFmt_DXT1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_DXT1.png)
-## TexFmt_D_Y16_FIXED_L.png
-![TexFmt_D_Y16_FIXED_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_D_Y16_FIXED_L.png)
 ## TexFmt_G8B8.png
 ![TexFmt_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_G8B8.png)
 ## TexFmt_G8B8_L.png
@@ -40,8 +38,6 @@
 ![TexFmt_R5G6B5_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R5G6B5_L.png)
 ## TexFmt_R8B8.png
 ![TexFmt_R8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R8B8.png)
-## TexFmt_R8B8_L.png
-![TexFmt_R8B8_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R8B8_L.png)
 ## TexFmt_R8G8B8A8.png
 ![TexFmt_R8G8B8A8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_R8G8B8A8.png)
 ## TexFmt_R8G8B8A8_L.png
@@ -54,8 +50,6 @@
 ![TexFmt_SZ_Index8_p32.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_SZ_Index8_p32.png)
 ## TexFmt_SZ_Index8_p64.png
 ![TexFmt_SZ_Index8_p64.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_SZ_Index8_p64.png)
-## TexFmt_UYVY.png
-![TexFmt_UYVY.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_UYVY.png)
 ## TexFmt_UYVY_L.png
 ![TexFmt_UYVY_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_UYVY_L.png)
 ## TexFmt_X1R5G5B5.png
@@ -72,7 +66,5 @@
 ![TexFmt_Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_Y8.png)
 ## TexFmt_Y8_L.png
 ![TexFmt_Y8_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_Y8_L.png)
-## TexFmt_YUY2.png
-![TexFmt_YUY2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_YUY2.png)
 ## TexFmt_YUY2_L.png
 ![TexFmt_YUY2_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_YUY2_L.png)
