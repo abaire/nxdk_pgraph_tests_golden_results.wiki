@@ -22,6 +22,7 @@ Results
 - [[Material_color_source|Results-Material_color_source]]
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
 - [[SetVertexData|Results-SetVertexData]]
+- [[Surface_clip|Results-Surface_clip]]
 - [[Texgen|Results-Texgen]]
 - [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
