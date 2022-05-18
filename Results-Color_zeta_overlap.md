@@ -1,5 +1,11 @@
 # Test suite Color_zeta_overlap
 
+## AdjacentWithAA.png
+![AdjacentWithAA.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Color_zeta_overlap/AdjacentWithAA.png)
+## AdjacentWithClipOffset_l.png
+![AdjacentWithClipOffset_l.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Color_zeta_overlap/AdjacentWithClipOffset_l.png)
+## AdjacentWithClipOffset_sz.png
+![AdjacentWithClipOffset_sz.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Color_zeta_overlap/AdjacentWithClipOffset_sz.png)
 ## ColorIntoZeta.png
 ![ColorIntoZeta.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Color_zeta_overlap/ColorIntoZeta.png)
 ## ColorIntoZeta_ZB.png
