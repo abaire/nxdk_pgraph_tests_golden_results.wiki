@@ -20,6 +20,7 @@ Results
 - [[Material_alpha|Results-Material_alpha]]
 - [[Material_color|Results-Material_color]]
 - [[Material_color_source|Results-Material_color_source]]
+- [[Null_surface|Results-Null_surface]]
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Surface_clip|Results-Surface_clip]]
