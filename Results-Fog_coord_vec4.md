@@ -1,5 +1,7 @@
 # Test suite Fog_coord_vec4
 
+## CoordNotSet.png
+![CoordNotSet.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_coord_vec4/CoordNotSet.png)
 ## W-0.00_0.25_0.00_0.00.png
 ![W-0.00_0.25_0.00_0.00.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_coord_vec4/W-0.00_0.25_0.00_0.00.png)
 ## W-0.30_0.30_0.30_1.00.png
