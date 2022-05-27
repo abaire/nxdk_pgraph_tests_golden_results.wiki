@@ -28,3 +28,9 @@
 ![Mov12.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_swizzle_tests/Mov12.png)
 ## Mov13.png
 ![Mov13.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_swizzle_tests/Mov13.png)
+## Mov14.png
+![Mov14.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_swizzle_tests/Mov14.png)
+## Mov15.png
+![Mov15.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_swizzle_tests/Mov15.png)
+## Mov16.png
+![Mov16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_swizzle_tests/Mov16.png)
