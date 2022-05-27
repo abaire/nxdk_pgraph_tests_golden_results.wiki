@@ -38,6 +38,7 @@ Results
 - [[Texture_signed_component_tests|Results-Texture_signed_component_tests]]
 - [[Vertex_shader_independence_tests|Results-Vertex_shader_independence_tests]]
 - [[Vertex_shader_rounding_tests|Results-Vertex_shader_rounding_tests]]
+- [[Vertex_shader_swizzle_tests|Results-Vertex_shader_swizzle_tests]]
 - [[Volume_texture|Results-Volume_texture]]
 - [[W_param|Results-W_param]]
 - [[Window_clip|Results-Window_clip]]
