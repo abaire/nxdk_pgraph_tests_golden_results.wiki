@@ -16,6 +16,7 @@ Results
 - [[Fog_vsh|Results-Fog_vsh]]
 - [[Front_face|Results-Front_face]]
 - [[Image_blit|Results-Image_blit]]
+- [[Inline_array_size_mismatch|Results-Inline_array_size_mismatch]]
 - [[Lighting_normals|Results-Lighting_normals]]
 - [[Material_alpha|Results-Material_alpha]]
 - [[Material_color|Results-Material_color]]
