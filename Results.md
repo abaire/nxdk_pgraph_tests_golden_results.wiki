@@ -5,6 +5,7 @@ Results
 - [[Attrib_float|Results-Attrib_float]]
 - [[Attrib_setter|Results-Attrib_setter]]
 - [[Clear|Results-Clear]]
+- [[Color_Zeta_Disable|Results-Color_Zeta_Disable]]
 - [[Color_mask_blend|Results-Color_mask_blend]]
 - [[Color_zeta_overlap|Results-Color_zeta_overlap]]
 - [[Combiner|Results-Combiner]]
