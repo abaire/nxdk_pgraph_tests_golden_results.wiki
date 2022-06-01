@@ -35,6 +35,7 @@ Results
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
 - [[Texture_border|Results-Texture_border]]
+- [[Texture_cubemap|Results-Texture_cubemap]]
 - [[Texture_format|Results-Texture_format]]
 - [[Texture_render_target|Results-Texture_render_target]]
 - [[Texture_render_update_in_place|Results-Texture_render_update_in_place]]
