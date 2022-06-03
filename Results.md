@@ -31,6 +31,7 @@ Results
 - [[Surface_pitch|Results-Surface_pitch]]
 - [[Texgen|Results-Texgen]]
 - [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]
+- [[Texture_CPU_Update|Results-Texture_CPU_Update]]
 - [[Texture_DXT|Results-Texture_DXT]]
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
