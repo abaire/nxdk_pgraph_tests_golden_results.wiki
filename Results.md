@@ -49,4 +49,3 @@ Results
 - [[W_param|Results-W_param]]
 - [[Window_clip|Results-Window_clip]]
 - [[Zero_stride|Results-Zero_stride]]
-- [[scripts|Results-scripts]]
