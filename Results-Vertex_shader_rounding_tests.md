@@ -4,6 +4,8 @@
 ![AdjacentGeometry_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/AdjacentGeometry_0.0000.png)
 ## AdjacentGeometry_0.0010.png
 ![AdjacentGeometry_0.0010.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/AdjacentGeometry_0.0010.png)
+## AdjacentGeometry_0.4999.png
+![AdjacentGeometry_0.4999.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/AdjacentGeometry_0.4999.png)
 ## AdjacentGeometry_0.5000.png
 ![AdjacentGeometry_0.5000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/AdjacentGeometry_0.5000.png)
 ## AdjacentGeometry_0.5624.png
@@ -26,6 +28,8 @@
 ![GeometrySubscreen_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySubscreen_0.0000.png)
 ## GeometrySubscreen_0.0010.png
 ![GeometrySubscreen_0.0010.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySubscreen_0.0010.png)
+## GeometrySubscreen_0.4999.png
+![GeometrySubscreen_0.4999.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySubscreen_0.4999.png)
 ## GeometrySubscreen_0.5000.png
 ![GeometrySubscreen_0.5000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySubscreen_0.5000.png)
 ## GeometrySubscreen_0.5624.png
@@ -42,6 +46,8 @@
 ![GeometrySuperscreen_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySuperscreen_0.0000.png)
 ## GeometrySuperscreen_0.0010.png
 ![GeometrySuperscreen_0.0010.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySuperscreen_0.0010.png)
+## GeometrySuperscreen_0.4999.png
+![GeometrySuperscreen_0.4999.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySuperscreen_0.4999.png)
 ## GeometrySuperscreen_0.5000.png
 ![GeometrySuperscreen_0.5000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/GeometrySuperscreen_0.5000.png)
 ## GeometrySuperscreen_0.5624.png
@@ -58,6 +64,8 @@
 ![Geometry_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/Geometry_0.0000.png)
 ## Geometry_0.0010.png
 ![Geometry_0.0010.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/Geometry_0.0010.png)
+## Geometry_0.4999.png
+![Geometry_0.4999.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/Geometry_0.4999.png)
 ## Geometry_0.5000.png
 ![Geometry_0.5000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/Geometry_0.5000.png)
 ## Geometry_0.5624.png
@@ -74,6 +82,8 @@
 ![ProjAdjacentGeometry_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/ProjAdjacentGeometry_0.0000.png)
 ## ProjAdjacentGeometry_0.0010.png
 ![ProjAdjacentGeometry_0.0010.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/ProjAdjacentGeometry_0.0010.png)
+## ProjAdjacentGeometry_0.4999.png
+![ProjAdjacentGeometry_0.4999.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/ProjAdjacentGeometry_0.4999.png)
 ## ProjAdjacentGeometry_0.5000.png
 ![ProjAdjacentGeometry_0.5000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Vertex_shader_rounding_tests/ProjAdjacentGeometry_0.5000.png)
 ## ProjAdjacentGeometry_0.5624.png
