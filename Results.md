@@ -26,6 +26,7 @@ Results
 - [[Null_surface|Results-Null_surface]]
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
 - [[SetVertexData|Results-SetVertexData]]
+- [[Shade_model|Results-Shade_model]]
 - [[Stencil|Results-Stencil]]
 - [[Surface_clip|Results-Surface_clip]]
 - [[Surface_pitch|Results-Surface_pitch]]
