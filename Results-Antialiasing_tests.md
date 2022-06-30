@@ -14,5 +14,7 @@
 ![FramebufferNotModifiedBySurfaceState.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FramebufferNotModifiedBySurfaceState.png)
 ## GPUAAWriteAfterCPUWrite.png
 ![GPUAAWriteAfterCPUWrite.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/GPUAAWriteAfterCPUWrite.png)
+## NonAACPURoundTrip.png
+![NonAACPURoundTrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/NonAACPURoundTrip.png)
 ## SurfaceStatesAreIndependent.png
 ![SurfaceStatesAreIndependent.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/SurfaceStatesAreIndependent.png)
