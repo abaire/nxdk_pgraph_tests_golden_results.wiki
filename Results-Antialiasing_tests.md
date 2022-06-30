@@ -8,3 +8,7 @@
 ![CreateSurfaceWithCenterCorner2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/CreateSurfaceWithCenterCorner2.png)
 ## CreateSurfaceWithSquareOffset4.png
 ![CreateSurfaceWithSquareOffset4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/CreateSurfaceWithSquareOffset4.png)
+## FramebufferNotModifiedBySurfaceState.png
+![FramebufferNotModifiedBySurfaceState.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FramebufferNotModifiedBySurfaceState.png)
+## SurfaceStatesAreIndependent.png
+![SurfaceStatesAreIndependent.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/SurfaceStatesAreIndependent.png)
