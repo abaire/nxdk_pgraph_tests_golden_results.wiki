@@ -12,5 +12,7 @@
 ![CreateSurfaceWithSquareOffset4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/CreateSurfaceWithSquareOffset4.png)
 ## FramebufferNotModifiedBySurfaceState.png
 ![FramebufferNotModifiedBySurfaceState.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FramebufferNotModifiedBySurfaceState.png)
+## GPUAAWriteAfterCPUWrite.png
+![GPUAAWriteAfterCPUWrite.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/GPUAAWriteAfterCPUWrite.png)
 ## SurfaceStatesAreIndependent.png
 ![SurfaceStatesAreIndependent.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/SurfaceStatesAreIndependent.png)
