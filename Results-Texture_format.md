@@ -1,33 +1,5 @@
 # Test suite Texture_format
 
-## Mip_A1R5G5B5.png
-![Mip_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_A1R5G5B5.png)
-## Mip_A4R4G4B4.png
-![Mip_A4R4G4B4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_A4R4G4B4.png)
-## Mip_A8B8G8R8.png
-![Mip_A8B8G8R8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_A8B8G8R8.png)
-## Mip_A8R8G8B8.png
-![Mip_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_A8R8G8B8.png)
-## Mip_A8Y8.png
-![Mip_A8Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_A8Y8.png)
-## Mip_AY8.png
-![Mip_AY8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_AY8.png)
-## Mip_B8G8R8A8.png
-![Mip_B8G8R8A8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_B8G8R8A8.png)
-## Mip_G8B8.png
-![Mip_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_G8B8.png)
-## Mip_R5G6B5.png
-![Mip_R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_R5G6B5.png)
-## Mip_R8B8.png
-![Mip_R8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_R8B8.png)
-## Mip_R8G8B8A8.png
-![Mip_R8G8B8A8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_R8G8B8A8.png)
-## Mip_X1R5G5B5.png
-![Mip_X1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_X1R5G5B5.png)
-## Mip_X8R8G8B8.png
-![Mip_X8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_X8R8G8B8.png)
-## Mip_Y8.png
-![Mip_Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/Mip_Y8.png)
 ## TexFmt_A1R5G5B5.png
 ![TexFmt_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_format/TexFmt_A1R5G5B5.png)
 ## TexFmt_A1R5G5B5_L.png
