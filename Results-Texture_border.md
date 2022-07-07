@@ -34,3 +34,5 @@
 ![Cube_BorderTex_SZ_4x4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_border/Cube_BorderTex_SZ_4x4.png)
 ## Cube_BorderTex_SZ_8x8.png
 ![Cube_BorderTex_SZ_8x8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_border/Cube_BorderTex_SZ_8x8.png)
+## xemu#1034.png
+![xemu#1034.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_border/xemu#1034.png)
