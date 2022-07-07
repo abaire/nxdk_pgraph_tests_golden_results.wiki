@@ -10,6 +10,10 @@
 ![CreateSurfaceWithCenterCorner2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/CreateSurfaceWithCenterCorner2.png)
 ## CreateSurfaceWithSquareOffset4.png
 ![CreateSurfaceWithSquareOffset4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/CreateSurfaceWithSquareOffset4.png)
+## FBSurfaceWithCenter1.png
+![FBSurfaceWithCenter1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FBSurfaceWithCenter1.png)
+## FBSurfaceWithCenterCorner2.png
+![FBSurfaceWithCenterCorner2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FBSurfaceWithCenterCorner2.png)
 ## FramebufferNotModifiedBySurfaceState.png
 ![FramebufferNotModifiedBySurfaceState.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Antialiasing_tests/FramebufferNotModifiedBySurfaceState.png)
 ## GPUAAWriteAfterCPUWrite.png
