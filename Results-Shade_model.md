@@ -96,3 +96,51 @@
 ![Prog_Tri_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fProg_Tri_Flat.png)
 ## Prog_Tri_Smooth.png
 ![Prog_Tri_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fProg_Tri_Smooth.png)
+## W_FixedTex_Poly_Flat.png
+![W_FixedTex_Poly_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Poly_Flat.png)
+## W_FixedTex_Poly_Smooth.png
+![W_FixedTex_Poly_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Poly_Smooth.png)
+## W_FixedTex_QuadStrip_Flat.png
+![W_FixedTex_QuadStrip_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_QuadStrip_Flat.png)
+## W_FixedTex_QuadStrip_Smooth.png
+![W_FixedTex_QuadStrip_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_QuadStrip_Smooth.png)
+## W_FixedTex_Quad_Flat.png
+![W_FixedTex_Quad_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Quad_Flat.png)
+## W_FixedTex_Quad_Smooth.png
+![W_FixedTex_Quad_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Quad_Smooth.png)
+## W_FixedTex_TriFan_Flat.png
+![W_FixedTex_TriFan_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_TriFan_Flat.png)
+## W_FixedTex_TriFan_Smooth.png
+![W_FixedTex_TriFan_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_TriFan_Smooth.png)
+## W_FixedTex_TriStrip_Flat.png
+![W_FixedTex_TriStrip_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_TriStrip_Flat.png)
+## W_FixedTex_TriStrip_Smooth.png
+![W_FixedTex_TriStrip_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_TriStrip_Smooth.png)
+## W_FixedTex_Tri_Flat.png
+![W_FixedTex_Tri_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Tri_Flat.png)
+## W_FixedTex_Tri_Smooth.png
+![W_FixedTex_Tri_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_FixedTex_Tri_Smooth.png)
+## W_Fixed_Poly_Flat.png
+![W_Fixed_Poly_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Poly_Flat.png)
+## W_Fixed_Poly_Smooth.png
+![W_Fixed_Poly_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Poly_Smooth.png)
+## W_Fixed_QuadStrip_Flat.png
+![W_Fixed_QuadStrip_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_QuadStrip_Flat.png)
+## W_Fixed_QuadStrip_Smooth.png
+![W_Fixed_QuadStrip_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_QuadStrip_Smooth.png)
+## W_Fixed_Quad_Flat.png
+![W_Fixed_Quad_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Quad_Flat.png)
+## W_Fixed_Quad_Smooth.png
+![W_Fixed_Quad_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Quad_Smooth.png)
+## W_Fixed_TriFan_Flat.png
+![W_Fixed_TriFan_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_TriFan_Flat.png)
+## W_Fixed_TriFan_Smooth.png
+![W_Fixed_TriFan_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_TriFan_Smooth.png)
+## W_Fixed_TriStrip_Flat.png
+![W_Fixed_TriStrip_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_TriStrip_Flat.png)
+## W_Fixed_TriStrip_Smooth.png
+![W_Fixed_TriStrip_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_TriStrip_Smooth.png)
+## W_Fixed_Tri_Flat.png
+![W_Fixed_Tri_Flat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Tri_Flat.png)
+## W_Fixed_Tri_Smooth.png
+![W_Fixed_Tri_Smooth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Shade_model%2fW_Fixed_Tri_Smooth.png)
