@@ -28,6 +28,7 @@ Results
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Shade_model|Results-Shade_model]]
+- [[Smoothing_control|Results-Smoothing_control]]
 - [[Stencil|Results-Stencil]]
 - [[Surface_clip|Results-Surface_clip]]
 - [[Surface_pitch|Results-Surface_pitch]]
