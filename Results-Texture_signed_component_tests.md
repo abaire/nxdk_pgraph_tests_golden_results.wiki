@@ -1,5 +1,7 @@
 # Test suite Texture_signed_component_tests
 
+## A8R8G8B8.png
+![A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2fA8R8G8B8.png)
 ## A8R8G8B8_0x0000.png
 ![A8R8G8B8_0x0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2fA8R8G8B8_0x0000.png)
 ## A8R8G8B8_0x0001.png
