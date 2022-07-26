@@ -34,3 +34,9 @@
 ![A8R8G8B8_0x000F.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2fA8R8G8B8_0x000F.png)
 ## txt_A8R8G8B8.png
 ![txt_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2ftxt_A8R8G8B8.png)
+## txt_A8R8G8B8_ADD.png
+![txt_A8R8G8B8_ADD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2ftxt_A8R8G8B8_ADD.png)
+## txt_A8R8G8B8_SADD.png
+![txt_A8R8G8B8_SADD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2ftxt_A8R8G8B8_SADD.png)
+## txt_A8R8G8B8_SREVSUB.png
+![txt_A8R8G8B8_SREVSUB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Texture_signed_component_tests%2ftxt_A8R8G8B8_SREVSUB.png)
