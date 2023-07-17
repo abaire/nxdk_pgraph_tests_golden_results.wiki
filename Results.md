@@ -14,6 +14,7 @@ Results
 - [[DMA_corruption_around_surfaces|Results-DMA_corruption_around_surfaces]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Depth_buffer_fixed_function|Results-Depth_buffer_fixed_function]]
+- [[Edge_flag|Results-Edge_flag]]
 - [[Fog|Results-Fog]]
 - [[Fog_coord_vec4|Results-Fog_coord_vec4]]
 - [[Fog_inf_coord|Results-Fog_inf_coord]]
