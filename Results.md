@@ -24,6 +24,7 @@ Results
 - [[Inline_array_size_mismatch|Results-Inline_array_size_mismatch]]
 - [[Lighting_Two_Sided|Results-Lighting_Two_Sided]]
 - [[Lighting_normals|Results-Lighting_normals]]
+- [[Line_width|Results-Line_width]]
 - [[Material_alpha|Results-Material_alpha]]
 - [[Material_color|Results-Material_color]]
 - [[Material_color_source|Results-Material_color_source]]
