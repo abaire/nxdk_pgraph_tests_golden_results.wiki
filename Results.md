@@ -8,6 +8,7 @@ Results
 - [[Blend_tests|Results-Blend_tests]]
 - [[Clear|Results-Clear]]
 - [[Color_Zeta_Disable|Results-Color_Zeta_Disable]]
+- [[Color_key|Results-Color_key]]
 - [[Color_mask_blend|Results-Color_mask_blend]]
 - [[Color_zeta_overlap|Results-Color_zeta_overlap]]
 - [[Combiner|Results-Combiner]]
