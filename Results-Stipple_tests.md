@@ -1,12 +1,12 @@
-# Test suite Stipple_tests
-
+Stipple_tests
+---
 ## Alternating_On.png
-![Alternating_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Stipple_tests%2fAlternating_On.png)
+![Alternating_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stipple_tests/Alternating_On.png)
 ## Border_On.png
-![Border_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Stipple_tests%2fBorder_On.png)
+![Border_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stipple_tests/Border_On.png)
 ## Checkered_Off.png
-![Checkered_Off.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Stipple_tests%2fCheckered_Off.png)
+![Checkered_Off.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stipple_tests/Checkered_Off.png)
 ## Checkered_On.png
-![Checkered_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Stipple_tests%2fCheckered_On.png)
+![Checkered_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stipple_tests/Checkered_On.png)
 ## Zero_On.png
-![Zero_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Stipple_tests%2fZero_On.png)
+![Zero_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stipple_tests/Zero_On.png)

@@ -1,14 +1,14 @@
-# Test suite Fog_vsh
-
+Fog_vsh
+---
 ## AFF-exp-planar.png
-![AFF-exp-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-exp-planar.png)
+![AFF-exp-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-exp-planar.png)
 ## AFF-exp2-planar.png
-![AFF-exp2-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-exp2-planar.png)
+![AFF-exp2-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-exp2-planar.png)
 ## AFF-exp2_abs-planar.png
-![AFF-exp2_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-exp2_abs-planar.png)
+![AFF-exp2_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-exp2_abs-planar.png)
 ## AFF-exp_abs-planar.png
-![AFF-exp_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-exp_abs-planar.png)
+![AFF-exp_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-exp_abs-planar.png)
 ## AFF-linear-planar.png
-![AFF-linear-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-linear-planar.png)
+![AFF-linear-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-linear-planar.png)
 ## AFF-linear_abs-planar.png
-![AFF-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/Fog_vsh%2fAFF-linear_abs-planar.png)
+![AFF-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_vsh/AFF-linear_abs-planar.png)
