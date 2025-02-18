@@ -33,6 +33,8 @@ Results
 - [[Material_color_source|Results-Material_color_source]]
 - [[Null_surface|Results-Null_surface]]
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
+- [[Point_params|Results-Point_params]]
+- [[Point_size|Results-Point_size]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Shade_model|Results-Shade_model]]
 - [[Smoothing_control|Results-Smoothing_control]]
