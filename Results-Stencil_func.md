@@ -32,11 +32,3 @@ Stencil_func
 ![NotEqual.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/NotEqual.png)
 ## NotEqual_ZB.png
 ![NotEqual_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/NotEqual_ZB.png)
-## Stencil_REPLACE_ST.png
-![Stencil_REPLACE_ST.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/Stencil_REPLACE_ST.png)
-## Stencil_REPLACE_ST_ZB.png
-![Stencil_REPLACE_ST_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/Stencil_REPLACE_ST_ZB.png)
-## Stencil_ZERO_ST.png
-![Stencil_ZERO_ST.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/Stencil_ZERO_ST.png)
-## Stencil_ZERO_ST_ZB.png
-![Stencil_ZERO_ST_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil_func/Stencil_ZERO_ST_ZB.png)
