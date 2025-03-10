@@ -55,6 +55,7 @@ Results
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_cubemap|Results-Texture_cubemap]]
 - [[Texture_format|Results-Texture_format]]
+- [[Texture_perspective_enable|Results-Texture_perspective_enable]]
 - [[Texture_render_target|Results-Texture_render_target]]
 - [[Texture_render_update_in_place|Results-Texture_render_update_in_place]]
 - [[Texture_shadow_comparator|Results-Texture_shadow_comparator]]
