@@ -1,5 +1,9 @@
 Specular
 ---
+## ControlFlagsLightDisable_FF.png
+![ControlFlagsLightDisable_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/ControlFlagsLightDisable_FF.png)
+## ControlFlagsLightDisable_VS.png
+![ControlFlagsLightDisable_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/ControlFlagsLightDisable_VS.png)
 ## ControlFlagsNoLight_FF.png
 ![ControlFlagsNoLight_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/ControlFlagsNoLight_FF.png)
 ## ControlFlagsNoLight_VS.png
