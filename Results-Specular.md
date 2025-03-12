@@ -16,3 +16,17 @@ Specular
 ![SpecParams_FF_MechAssault.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_MechAssault.png)
 ## SpecParams_FF_NinjaGaidenBlack.png
 ![SpecParams_FF_NinjaGaidenBlack.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_NinjaGaidenBlack.png)
+## SpecParams_FF_Pow0_1.png
+![SpecParams_FF_Pow0_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow0_1.png)
+## SpecParams_FF_Pow16_0.png
+![SpecParams_FF_Pow16_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow16_0.png)
+## SpecParams_FF_Pow1_0.png
+![SpecParams_FF_Pow1_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow1_0.png)
+## SpecParams_FF_Pow24_0.png
+![SpecParams_FF_Pow24_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow24_0.png)
+## SpecParams_FF_Pow2_0.png
+![SpecParams_FF_Pow2_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow2_0.png)
+## SpecParams_FF_Pow4_0.png
+![SpecParams_FF_Pow4_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow4_0.png)
+## SpecParams_FF_Pow8_0.png
+![SpecParams_FF_Pow8_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Specular/SpecParams_FF_Pow8_0.png)
