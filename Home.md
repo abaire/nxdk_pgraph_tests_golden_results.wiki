@@ -41,6 +41,7 @@ Results
 - [[Shade_model|Results-Shade_model]]
 - [[Smoothing_control|Results-Smoothing_control]]
 - [[Specular|Results-Specular]]
+- [[Specular_back|Results-Specular_back]]
 - [[Stencil|Results-Stencil]]
 - [[Stencil_func|Results-Stencil_func]]
 - [[Stipple_tests|Results-Stipple_tests]]
