@@ -1,5 +1,7 @@
 Surface_clip
 ---
+## DebugTextShouldClip.png
+![DebugTextShouldClip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/DebugTextShouldClip.png)
 ## XemuBug420.png
 ![XemuBug420.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/XemuBug420.png)
 ## rt_x0y0_w0h0.png
