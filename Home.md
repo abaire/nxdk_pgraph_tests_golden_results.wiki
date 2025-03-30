@@ -28,6 +28,7 @@ Results
 - [[Lighting_Two_Sided|Results-Lighting_Two_Sided]]
 - [[Lighting_control|Results-Lighting_control]]
 - [[Lighting_normals|Results-Lighting_normals]]
+- [[Lighting_range|Results-Lighting_range]]
 - [[Lighting_spotlight|Results-Lighting_spotlight]]
 - [[Line_width|Results-Line_width]]
 - [[Material_alpha|Results-Material_alpha]]
