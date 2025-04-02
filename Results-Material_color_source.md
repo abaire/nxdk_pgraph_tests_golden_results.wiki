@@ -1,5 +1,13 @@
 Material_color_source
 ---
+## Emissive_me0.png
+![Emissive_me0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Material_color_source/Emissive_me0.png)
+## Emissive_me0_15.png
+![Emissive_me0_15.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Material_color_source/Emissive_me0_15.png)
+## Emissive_me0_5.png
+![Emissive_me0_5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Material_color_source/Emissive_me0_5.png)
+## Emissive_me1_0.png
+![Emissive_me1_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Material_color_source/Emissive_me1_0.png)
 ## FromMaterial.png
 ![FromMaterial.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Material_color_source/FromMaterial.png)
 ## FromMaterial_2light.png
