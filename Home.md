@@ -20,6 +20,7 @@ Results
 - [[Edge_flag|Results-Edge_flag]]
 - [[Fog|Results-Fog]]
 - [[Fog_coord_vec4|Results-Fog_coord_vec4]]
+- [[Fog_exceptional_value|Results-Fog_exceptional_value]]
 - [[Fog_inf_coord|Results-Fog_inf_coord]]
 - [[Fog_vsh|Results-Fog_vsh]]
 - [[Front_face|Results-Front_face]]
