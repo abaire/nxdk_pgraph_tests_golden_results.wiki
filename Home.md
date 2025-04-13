@@ -50,6 +50,7 @@ Results
 - [[Stencil_func|Results-Stencil_func]]
 - [[Stipple_tests|Results-Stipple_tests]]
 - [[Surface_clip|Results-Surface_clip]]
+- [[Surface_format|Results-Surface_format]]
 - [[Surface_pitch|Results-Surface_pitch]]
 - [[Swath_width|Results-Swath_width]]
 - [[Texgen|Results-Texgen]]
