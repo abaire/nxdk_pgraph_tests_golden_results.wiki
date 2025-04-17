@@ -30,6 +30,7 @@ Results
 - [[Image_blit|Results-Image_blit]]
 - [[Inline_array_size_mismatch|Results-Inline_array_size_mismatch]]
 - [[Lighting_Two_Sided|Results-Lighting_Two_Sided]]
+- [[Lighting_accumulation|Results-Lighting_accumulation]]
 - [[Lighting_control|Results-Lighting_control]]
 - [[Lighting_normals|Results-Lighting_normals]]
 - [[Lighting_range|Results-Lighting_range]]
