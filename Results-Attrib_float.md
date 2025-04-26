@@ -22,3 +22,5 @@ Attrib_float
 ![0_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_float/0_1.png)
 ## 0_8.png
 ![0_8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_float/0_8.png)
+## Colors.png
+![Colors.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_float/Colors.png)
