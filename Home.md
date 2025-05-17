@@ -62,6 +62,7 @@ Results
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
 - [[Texture_border|Results-Texture_border]]
+- [[Texture_border_color|Results-Texture_border_color]]
 - [[Texture_cubemap|Results-Texture_cubemap]]
 - [[Texture_format|Results-Texture_format]]
 - [[Texture_perspective_enable|Results-Texture_perspective_enable]]
