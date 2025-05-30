@@ -1,5 +1,7 @@
 Image_blit
 ---
+## DirtyOverlappedDestSurf.png
+![DirtyOverlappedDestSurf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/DirtyOverlappedDestSurf.png)
 ## ImgBlt_BLENDAND_XRGB_B00000000.png
 ![ImgBlt_BLENDAND_XRGB_B00000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_BLENDAND_XRGB_B00000000.png)
 ## ImgBlt_BLENDAND_XRGB_B007FFFFF.png
