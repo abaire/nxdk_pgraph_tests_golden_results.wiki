@@ -34,3 +34,5 @@ Color_key
 ![ProgTex_Disabled.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_key/ProgTex_Disabled.png)
 ## UnsampledTex.png
 ![UnsampledTex.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_key/UnsampledTex.png)
+## XAlphaFormat.png
+![XAlphaFormat.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_key/XAlphaFormat.png)
