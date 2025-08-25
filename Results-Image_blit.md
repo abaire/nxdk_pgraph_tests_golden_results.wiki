@@ -42,6 +42,20 @@ Image_blit
 ![ImgBlt_BLENDAND_ZRGB_B66800000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_BLENDAND_ZRGB_B66800000.png)
 ## ImgBlt_BLENDAND_ZRGB_B7F800000.png
 ![ImgBlt_BLENDAND_ZRGB_B7F800000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_BLENDAND_ZRGB_B7F800000.png)
+## ImgBlt_Clip_0_0_640_480.png
+![ImgBlt_Clip_0_0_640_480.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_0_0_640_480.png)
+## ImgBlt_Clip_300_200_16_24.png
+![ImgBlt_Clip_300_200_16_24.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_300_200_16_24.png)
+## ImgBlt_Clip_320_240_0_0.png
+![ImgBlt_Clip_320_240_0_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_320_240_0_0.png)
+## ImgBlt_Clip_320_240_0_10.png
+![ImgBlt_Clip_320_240_0_10.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_320_240_0_10.png)
+## ImgBlt_Clip_320_240_1_1.png
+![ImgBlt_Clip_320_240_1_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_320_240_1_1.png)
+## ImgBlt_Clip_320_240_640_480.png
+![ImgBlt_Clip_320_240_640_480.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_320_240_640_480.png)
+## ImgBlt_Clip_320_240_64_40.png
+![ImgBlt_Clip_320_240_64_40.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_Clip_320_240_64_40.png)
 ## ImgBlt_SRCCOPY_ARGB_B00000000.png
 ![ImgBlt_SRCCOPY_ARGB_B00000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_SRCCOPY_ARGB_B00000000.png)
 ## ImgBlt_SRCCOPY_XRGB_B00000000.png
