@@ -16,6 +16,7 @@ Results
 - [[Combiner|Results-Combiner]]
 - [[Context_switch|Results-Context_switch]]
 - [[DMA_corruption_around_surfaces|Results-DMA_corruption_around_surfaces]]
+- [[Degenerate_begin_end|Results-Degenerate_begin_end]]
 - [[Depth_buffer|Results-Depth_buffer]]
 - [[Depth_buffer_fixed_function|Results-Depth_buffer_fixed_function]]
 - [[Depth_function|Results-Depth_function]]
