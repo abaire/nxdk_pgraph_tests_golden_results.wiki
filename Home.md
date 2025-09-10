@@ -82,4 +82,5 @@ Results
 - [[Weight_setter|Results-Weight_setter]]
 - [[Window_clip|Results-Window_clip]]
 - [[ZMinMaxControl|Results-ZMinMaxControl]]
+- [[ZPass_pixel_count|Results-ZPass_pixel_count]]
 - [[Zero_stride|Results-Zero_stride]]
