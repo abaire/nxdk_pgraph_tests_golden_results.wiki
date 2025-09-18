@@ -63,6 +63,7 @@ Results
 - [[Texture_CPU_Update|Results-Texture_CPU_Update]]
 - [[Texture_DXT|Results-Texture_DXT]]
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
+- [[Texture_LOD_Bias|Results-Texture_LOD_Bias]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_border_color|Results-Texture_border_color]]
