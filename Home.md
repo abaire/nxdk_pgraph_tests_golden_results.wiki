@@ -65,6 +65,7 @@ Results
 - [[Texture_Framebuffer_Blit|Results-Texture_Framebuffer_Blit]]
 - [[Texture_LOD_Bias|Results-Texture_LOD_Bias]]
 - [[Texture_Matrix|Results-Texture_Matrix]]
+- [[Texture_anisotropy|Results-Texture_anisotropy]]
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_border_color|Results-Texture_border_color]]
 - [[Texture_cubemap|Results-Texture_cubemap]]
