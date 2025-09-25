@@ -18,3 +18,35 @@ Point_params
 ![PointParamsOn_SmoothOn_128_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/PointParamsOn_SmoothOn_128_FF.png)
 ## PointParamsOn_SmoothOn_128_VS.png
 ![PointParamsOn_SmoothOn_128_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/PointParamsOn_SmoothOn_128_VS.png)
+## Scale_0_0_0_FF.png
+![Scale_0_0_0_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_0_0_FF.png)
+## Scale_0_0_0_VS.png
+![Scale_0_0_0_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_0_0_VS.png)
+## Scale_0_0_1_FF.png
+![Scale_0_0_1_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_0_1_FF.png)
+## Scale_0_0_1_VS.png
+![Scale_0_0_1_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_0_1_VS.png)
+## Scale_0_1_0_FF.png
+![Scale_0_1_0_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_1_0_FF.png)
+## Scale_0_1_0_VS.png
+![Scale_0_1_0_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_1_0_VS.png)
+## Scale_0_1_1_FF.png
+![Scale_0_1_1_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_1_1_FF.png)
+## Scale_0_1_1_VS.png
+![Scale_0_1_1_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_0_1_1_VS.png)
+## Scale_4_0_0_FF.png
+![Scale_4_0_0_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_0_0_FF.png)
+## Scale_4_0_0_VS.png
+![Scale_4_0_0_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_0_0_VS.png)
+## Scale_4_0_1_FF.png
+![Scale_4_0_1_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_0_1_FF.png)
+## Scale_4_0_1_VS.png
+![Scale_4_0_1_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_0_1_VS.png)
+## Scale_4_1_0_FF.png
+![Scale_4_1_0_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_1_0_FF.png)
+## Scale_4_1_0_VS.png
+![Scale_4_1_0_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_1_0_VS.png)
+## Scale_4_1_1_FF.png
+![Scale_4_1_1_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_1_1_FF.png)
+## Scale_4_1_1_VS.png
+![Scale_4_1_1_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_params/Scale_4_1_1_VS.png)
