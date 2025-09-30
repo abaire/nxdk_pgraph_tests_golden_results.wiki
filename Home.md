@@ -44,6 +44,7 @@ Results
 - [[Material_color_source|Results-Material_color_source]]
 - [[Null_surface|Results-Null_surface]]
 - [[Overlapping_draw_modes|Results-Overlapping_draw_modes]]
+- [[Pixel_shader|Results-Pixel_shader]]
 - [[Point_params|Results-Point_params]]
 - [[Point_size|Results-Point_size]]
 - [[SetVertexData|Results-SetVertexData]]
