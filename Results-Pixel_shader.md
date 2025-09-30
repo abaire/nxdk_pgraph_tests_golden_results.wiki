@@ -6,5 +6,9 @@ Pixel_shader
 ![BumpEnvMapLuminance.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/BumpEnvMapLuminance.png)
 ## ClipPlane.png
 ![ClipPlane.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/ClipPlane.png)
+## DotST.png
+![DotST.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotST.png)
+## DotZW.png
+![DotZW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW.png)
 ## Passthru.png
 ![Passthru.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/Passthru.png)
