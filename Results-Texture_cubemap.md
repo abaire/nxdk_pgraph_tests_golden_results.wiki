@@ -14,6 +14,18 @@ Texture_cubemap
 ![DotReflectDiffuse_HiLoHemi.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectDiffuse_HiLoHemi.png)
 ## DotReflectDiffuse_HiLo_1.png
 ![DotReflectDiffuse_HiLo_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectDiffuse_HiLo_1.png)
+## DotReflectSpecConst_-1to1.png
+![DotReflectSpecConst_-1to1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_-1to1.png)
+## DotReflectSpecConst_-1to1D3D.png
+![DotReflectSpecConst_-1to1D3D.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_-1to1D3D.png)
+## DotReflectSpecConst_-1to1GL.png
+![DotReflectSpecConst_-1to1GL.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_-1to1GL.png)
+## DotReflectSpecConst_0to1.png
+![DotReflectSpecConst_0to1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_0to1.png)
+## DotReflectSpecConst_HiLoHemi.png
+![DotReflectSpecConst_HiLoHemi.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_HiLoHemi.png)
+## DotReflectSpecConst_HiLo_1.png
+![DotReflectSpecConst_HiLo_1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpecConst_HiLo_1.png)
 ## DotReflectSpec_-1to1.png
 ![DotReflectSpec_-1to1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/DotReflectSpec_-1to1.png)
 ## DotReflectSpec_-1to1D3D.png
