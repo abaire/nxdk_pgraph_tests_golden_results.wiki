@@ -1,5 +1,21 @@
 Blend_surface
 ---
+## 1-DstAlpha_ARGB8.png
+![1-DstAlpha_ARGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_ARGB8.png)
+## 1-DstAlpha_R5G6B5.png
+![1-DstAlpha_R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_R5G6B5.png)
+## 1-DstAlpha_XA_O1A7RGB8.png
+![1-DstAlpha_XA_O1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_XA_O1A7RGB8.png)
+## 1-DstAlpha_XA_Z1A7RGB8.png
+![1-DstAlpha_XA_Z1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_XA_Z1A7RGB8.png)
+## 1-DstAlpha_X_O1RGB5.png
+![1-DstAlpha_X_O1RGB5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_X_O1RGB5.png)
+## 1-DstAlpha_X_ORGB8.png
+![1-DstAlpha_X_ORGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_X_ORGB8.png)
+## 1-DstAlpha_X_Z1RGB5.png
+![1-DstAlpha_X_Z1RGB5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_X_Z1RGB5.png)
+## 1-DstAlpha_X_ZRGB8.png
+![1-DstAlpha_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/1-DstAlpha_X_ZRGB8.png)
 ## ARGB8_Add_SrcA_1-SrcA.png
 ![ARGB8_Add_SrcA_1-SrcA.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_surface/ARGB8_Add_SrcA_1-SrcA.png)
 ## ARGB8_Add_SrcA_DstA.png
