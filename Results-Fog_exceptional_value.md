@@ -48,3 +48,51 @@ Fog_exceptional_value
 ![FogExc-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/FogExc-linear_abs-planar.png)
 ## FogExc-linear_abs-spec_alpha.png
 ![FogExc-linear_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/FogExc-linear_abs-spec_alpha.png)
+## RCP-FogExc-exp-abs_planar.png
+![RCP-FogExc-exp-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp-abs_planar.png)
+## RCP-FogExc-exp-fog_x.png
+![RCP-FogExc-exp-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp-fog_x.png)
+## RCP-FogExc-exp-planar.png
+![RCP-FogExc-exp-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp-planar.png)
+## RCP-FogExc-exp-spec_alpha.png
+![RCP-FogExc-exp-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp-spec_alpha.png)
+## RCP-FogExc-exp2-abs_planar.png
+![RCP-FogExc-exp2-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2-abs_planar.png)
+## RCP-FogExc-exp2-fog_x.png
+![RCP-FogExc-exp2-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2-fog_x.png)
+## RCP-FogExc-exp2-planar.png
+![RCP-FogExc-exp2-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2-planar.png)
+## RCP-FogExc-exp2-spec_alpha.png
+![RCP-FogExc-exp2-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2-spec_alpha.png)
+## RCP-FogExc-exp2_abs-abs_planar.png
+![RCP-FogExc-exp2_abs-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2_abs-abs_planar.png)
+## RCP-FogExc-exp2_abs-fog_x.png
+![RCP-FogExc-exp2_abs-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2_abs-fog_x.png)
+## RCP-FogExc-exp2_abs-planar.png
+![RCP-FogExc-exp2_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2_abs-planar.png)
+## RCP-FogExc-exp2_abs-spec_alpha.png
+![RCP-FogExc-exp2_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp2_abs-spec_alpha.png)
+## RCP-FogExc-exp_abs-abs_planar.png
+![RCP-FogExc-exp_abs-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp_abs-abs_planar.png)
+## RCP-FogExc-exp_abs-fog_x.png
+![RCP-FogExc-exp_abs-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp_abs-fog_x.png)
+## RCP-FogExc-exp_abs-planar.png
+![RCP-FogExc-exp_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp_abs-planar.png)
+## RCP-FogExc-exp_abs-spec_alpha.png
+![RCP-FogExc-exp_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-exp_abs-spec_alpha.png)
+## RCP-FogExc-linear-abs_planar.png
+![RCP-FogExc-linear-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear-abs_planar.png)
+## RCP-FogExc-linear-fog_x.png
+![RCP-FogExc-linear-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear-fog_x.png)
+## RCP-FogExc-linear-planar.png
+![RCP-FogExc-linear-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear-planar.png)
+## RCP-FogExc-linear-spec_alpha.png
+![RCP-FogExc-linear-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear-spec_alpha.png)
+## RCP-FogExc-linear_abs-abs_planar.png
+![RCP-FogExc-linear_abs-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-abs_planar.png)
+## RCP-FogExc-linear_abs-fog_x.png
+![RCP-FogExc-linear_abs-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-fog_x.png)
+## RCP-FogExc-linear_abs-planar.png
+![RCP-FogExc-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-planar.png)
+## RCP-FogExc-linear_abs-spec_alpha.png
+![RCP-FogExc-linear_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-spec_alpha.png)
