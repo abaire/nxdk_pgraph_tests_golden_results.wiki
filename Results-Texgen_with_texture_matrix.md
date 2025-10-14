@@ -66,6 +66,28 @@ Texgen_with_texture_matrix
 ![NormalMap_ShiftVMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/NormalMap_ShiftVMinus.png)
 ## NormalMap_ShiftVPlus.png
 ![NormalMap_ShiftVPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/NormalMap_ShiftVPlus.png)
+## ObjectLinear_Arbitrary.png
+![ObjectLinear_Arbitrary.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_Arbitrary.png)
+## ObjectLinear_Double.png
+![ObjectLinear_Double.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_Double.png)
+## ObjectLinear_Half.png
+![ObjectLinear_Half.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_Half.png)
+## ObjectLinear_Identity.png
+![ObjectLinear_Identity.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_Identity.png)
+## ObjectLinear_RotateX.png
+![ObjectLinear_RotateX.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_RotateX.png)
+## ObjectLinear_RotateY.png
+![ObjectLinear_RotateY.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_RotateY.png)
+## ObjectLinear_RotateZ.png
+![ObjectLinear_RotateZ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_RotateZ.png)
+## ObjectLinear_ShiftHMinus.png
+![ObjectLinear_ShiftHMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_ShiftHMinus.png)
+## ObjectLinear_ShiftHPlus.png
+![ObjectLinear_ShiftHPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_ShiftHPlus.png)
+## ObjectLinear_ShiftVMinus.png
+![ObjectLinear_ShiftVMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_ShiftVMinus.png)
+## ObjectLinear_ShiftVPlus.png
+![ObjectLinear_ShiftVPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ObjectLinear_ShiftVPlus.png)
 ## ReflectionMap_Arbitrary.png
 ![ReflectionMap_Arbitrary.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ReflectionMap_Arbitrary.png)
 ## ReflectionMap_Double.png
@@ -88,3 +110,25 @@ Texgen_with_texture_matrix
 ![ReflectionMap_ShiftVMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ReflectionMap_ShiftVMinus.png)
 ## ReflectionMap_ShiftVPlus.png
 ![ReflectionMap_ShiftVPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/ReflectionMap_ShiftVPlus.png)
+## SphereMap_Arbitrary.png
+![SphereMap_Arbitrary.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_Arbitrary.png)
+## SphereMap_Double.png
+![SphereMap_Double.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_Double.png)
+## SphereMap_Half.png
+![SphereMap_Half.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_Half.png)
+## SphereMap_Identity.png
+![SphereMap_Identity.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_Identity.png)
+## SphereMap_RotateX.png
+![SphereMap_RotateX.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_RotateX.png)
+## SphereMap_RotateY.png
+![SphereMap_RotateY.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_RotateY.png)
+## SphereMap_RotateZ.png
+![SphereMap_RotateZ.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_RotateZ.png)
+## SphereMap_ShiftHMinus.png
+![SphereMap_ShiftHMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_ShiftHMinus.png)
+## SphereMap_ShiftHPlus.png
+![SphereMap_ShiftHPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_ShiftHPlus.png)
+## SphereMap_ShiftVMinus.png
+![SphereMap_ShiftVMinus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_ShiftVMinus.png)
+## SphereMap_ShiftVPlus.png
+![SphereMap_ShiftVPlus.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texgen_with_texture_matrix/SphereMap_ShiftVPlus.png)
