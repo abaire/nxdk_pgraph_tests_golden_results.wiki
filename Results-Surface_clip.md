@@ -6,6 +6,10 @@ Surface_clip
 ![XemuBug420.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/XemuBug420.png)
 ## rt_x0y0_w0h0.png
 ![rt_x0y0_w0h0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/rt_x0y0_w0h0.png)
+## rt_x0y0_w0h384.png
+![rt_x0y0_w0h384.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/rt_x0y0_w0h384.png)
+## rt_x0y0_w512h0.png
+![rt_x0y0_w512h0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/rt_x0y0_w512h0.png)
 ## rt_x0y0_w512h384.png
 ![rt_x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/rt_x0y0_w512h384.png)
 ## rt_x0y0_w640h480.png
@@ -26,6 +30,22 @@ Surface_clip
 ![x0y0_w0h0_B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h0_B8.png)
 ## x0y0_w0h0_G8B8.png
 ![x0y0_w0h0_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h0_G8B8.png)
+## x0y0_w0h384.png
+![x0y0_w0h384.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h384.png)
+## x0y0_w0h384_A8R8G8B8.png
+![x0y0_w0h384_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h384_A8R8G8B8.png)
+## x0y0_w0h384_B8.png
+![x0y0_w0h384_B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h384_B8.png)
+## x0y0_w0h384_G8B8.png
+![x0y0_w0h384_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w0h384_G8B8.png)
+## x0y0_w512h0.png
+![x0y0_w512h0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w512h0.png)
+## x0y0_w512h0_A8R8G8B8.png
+![x0y0_w512h0_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w512h0_A8R8G8B8.png)
+## x0y0_w512h0_B8.png
+![x0y0_w512h0_B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w512h0_B8.png)
+## x0y0_w512h0_G8B8.png
+![x0y0_w512h0_G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w512h0_G8B8.png)
 ## x0y0_w512h384.png
 ![x0y0_w512h384.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_clip/x0y0_w512h384.png)
 ## x0y0_w512h384_A8R8G8B8.png
