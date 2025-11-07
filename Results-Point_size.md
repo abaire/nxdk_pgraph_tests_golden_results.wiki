@@ -10,6 +10,8 @@ Point_size
 ![PointSmoothOff_01_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOff_01_VS.png)
 ## PointSmoothOff_04_FF.png
 ![PointSmoothOff_04_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOff_04_FF.png)
+## PointSmoothOff_04_VS.png
+![PointSmoothOff_04_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOff_04_VS.png)
 ## PointSmoothOff_08_FF.png
 ![PointSmoothOff_08_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOff_08_FF.png)
 ## PointSmoothOff_08_VS.png
