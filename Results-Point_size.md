@@ -1,5 +1,9 @@
 Point_size
 ---
+## LargestPointSize_FF.png
+![LargestPointSize_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/LargestPointSize_FF.png)
+## LargestPointSize_VS.png
+![LargestPointSize_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/LargestPointSize_VS.png)
 ## PointSmoothOff_01_FF.png
 ![PointSmoothOff_01_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOff_01_FF.png)
 ## PointSmoothOff_01_VS.png
