@@ -36,3 +36,5 @@ Point_size
 ![PointSmoothOn_16_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOn_16_FF.png)
 ## PointSmoothOn_16_VS.png
 ![PointSmoothOn_16_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/PointSmoothOn_16_VS.png)
+## VSPointSize.png
+![VSPointSize.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/VSPointSize.png)
