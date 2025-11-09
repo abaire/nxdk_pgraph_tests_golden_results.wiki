@@ -48,6 +48,7 @@ Results
 - [[Pixel_shader|Results-Pixel_shader]]
 - [[Point_params|Results-Point_params]]
 - [[Point_size|Results-Point_size]]
+- [[Point_sprite|Results-Point_sprite]]
 - [[SetVertexData|Results-SetVertexData]]
 - [[Shade_model|Results-Shade_model]]
 - [[Smoothing_control|Results-Smoothing_control]]
