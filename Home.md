@@ -75,6 +75,7 @@ Results
 - [[Texture_border_color|Results-Texture_border_color]]
 - [[Texture_cubemap|Results-Texture_cubemap]]
 - [[Texture_format|Results-Texture_format]]
+- [[Texture_palette|Results-Texture_palette]]
 - [[Texture_perspective_enable|Results-Texture_perspective_enable]]
 - [[Texture_render_target|Results-Texture_render_target]]
 - [[Texture_render_update_in_place|Results-Texture_render_update_in_place]]
