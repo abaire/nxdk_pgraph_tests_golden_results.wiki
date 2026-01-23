@@ -20,6 +20,8 @@ Volume_texture
 ![DXT1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/DXT1.png)
 ## G8B8.png
 ![G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/G8B8.png)
+## R16B16.png
+![R16B16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/R16B16.png)
 ## R5G6B5.png
 ![R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/R5G6B5.png)
 ## R6G5B5.png
@@ -34,5 +36,7 @@ Volume_texture
 ![X1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/X1R5G5B5.png)
 ## X8R8G8B8.png
 ![X8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/X8R8G8B8.png)
+## Y16.png
+![Y16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/Y16.png)
 ## Y8.png
 ![Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Volume_texture/Y8.png)

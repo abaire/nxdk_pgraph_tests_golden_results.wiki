@@ -96,6 +96,54 @@ Shade_model
 ![Fixed_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/Fixed_Tri_Smooth_First.png)
 ## Fixed_Tri_Smooth_Last.png
 ![Fixed_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/Fixed_Tri_Smooth_Last.png)
+## ProgLM_Poly_Flat_First.png
+![ProgLM_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Poly_Flat_First.png)
+## ProgLM_Poly_Flat_Last.png
+![ProgLM_Poly_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Poly_Flat_Last.png)
+## ProgLM_Poly_Smooth_First.png
+![ProgLM_Poly_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Poly_Smooth_First.png)
+## ProgLM_Poly_Smooth_Last.png
+![ProgLM_Poly_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Poly_Smooth_Last.png)
+## ProgLM_QuadStrip_Flat_First.png
+![ProgLM_QuadStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_QuadStrip_Flat_First.png)
+## ProgLM_QuadStrip_Flat_Last.png
+![ProgLM_QuadStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_QuadStrip_Flat_Last.png)
+## ProgLM_QuadStrip_Smooth_First.png
+![ProgLM_QuadStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_QuadStrip_Smooth_First.png)
+## ProgLM_QuadStrip_Smooth_Last.png
+![ProgLM_QuadStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_QuadStrip_Smooth_Last.png)
+## ProgLM_Quad_Flat_First.png
+![ProgLM_Quad_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Quad_Flat_First.png)
+## ProgLM_Quad_Flat_Last.png
+![ProgLM_Quad_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Quad_Flat_Last.png)
+## ProgLM_Quad_Smooth_First.png
+![ProgLM_Quad_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Quad_Smooth_First.png)
+## ProgLM_Quad_Smooth_Last.png
+![ProgLM_Quad_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Quad_Smooth_Last.png)
+## ProgLM_TriFan_Flat_First.png
+![ProgLM_TriFan_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriFan_Flat_First.png)
+## ProgLM_TriFan_Flat_Last.png
+![ProgLM_TriFan_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriFan_Flat_Last.png)
+## ProgLM_TriFan_Smooth_First.png
+![ProgLM_TriFan_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriFan_Smooth_First.png)
+## ProgLM_TriFan_Smooth_Last.png
+![ProgLM_TriFan_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriFan_Smooth_Last.png)
+## ProgLM_TriStrip_Flat_First.png
+![ProgLM_TriStrip_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriStrip_Flat_First.png)
+## ProgLM_TriStrip_Flat_Last.png
+![ProgLM_TriStrip_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriStrip_Flat_Last.png)
+## ProgLM_TriStrip_Smooth_First.png
+![ProgLM_TriStrip_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriStrip_Smooth_First.png)
+## ProgLM_TriStrip_Smooth_Last.png
+![ProgLM_TriStrip_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_TriStrip_Smooth_Last.png)
+## ProgLM_Tri_Flat_First.png
+![ProgLM_Tri_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Tri_Flat_First.png)
+## ProgLM_Tri_Flat_Last.png
+![ProgLM_Tri_Flat_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Tri_Flat_Last.png)
+## ProgLM_Tri_Smooth_First.png
+![ProgLM_Tri_Smooth_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Tri_Smooth_First.png)
+## ProgLM_Tri_Smooth_Last.png
+![ProgLM_Tri_Smooth_Last.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgLM_Tri_Smooth_Last.png)
 ## ProgTex_Poly_Flat_First.png
 ![ProgTex_Poly_Flat_First.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Shade_model/ProgTex_Poly_Flat_First.png)
 ## ProgTex_Poly_Flat_Last.png
