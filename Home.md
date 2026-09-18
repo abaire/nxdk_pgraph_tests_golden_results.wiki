@@ -61,6 +61,7 @@ Results
 - [[Stencil|Results-Stencil]]
 - [[Stencil_func|Results-Stencil_func]]
 - [[Stipple_tests|Results-Stipple_tests]]
+- [[Surface_as_vertex_array|Results-Surface_as_vertex_array]]
 - [[Surface_clip|Results-Surface_clip]]
 - [[Surface_format|Results-Surface_format]]
 - [[Surface_pitch|Results-Surface_pitch]]
