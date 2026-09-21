@@ -32,6 +32,7 @@ Results
 - [[Fog_gen|Results-Fog_gen]]
 - [[Fog_inf_coord|Results-Fog_inf_coord]]
 - [[Fog_param|Results-Fog_param]]
+- [[Fog_planar_vsh|Results-Fog_planar_vsh]]
 - [[Fog_vsh|Results-Fog_vsh]]
 - [[Front_face|Results-Front_face]]
 - [[High_vertex_count|Results-High_vertex_count]]
