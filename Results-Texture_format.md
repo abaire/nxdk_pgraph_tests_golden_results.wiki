@@ -1,5 +1,19 @@
 Texture_format
 ---
+## DepthFmt_D_X8Y24_FIXED.png
+![DepthFmt_D_X8Y24_FIXED.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_X8Y24_FIXED.png)
+## DepthFmt_D_X8Y24_FIXED_L.png
+![DepthFmt_D_X8Y24_FIXED_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_X8Y24_FIXED_L.png)
+## DepthFmt_D_X8Y24_FLOAT.png
+![DepthFmt_D_X8Y24_FLOAT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_X8Y24_FLOAT.png)
+## DepthFmt_D_Y16_FIXED.png
+![DepthFmt_D_Y16_FIXED.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_Y16_FIXED.png)
+## DepthFmt_D_Y16_FIXED_L.png
+![DepthFmt_D_Y16_FIXED_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_Y16_FIXED_L.png)
+## DepthFmt_D_Y16_FLOAT.png
+![DepthFmt_D_Y16_FLOAT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_Y16_FLOAT.png)
+## DepthFmt_D_Y16_FLOAT_L.png
+![DepthFmt_D_Y16_FLOAT_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/DepthFmt_D_Y16_FLOAT_L.png)
 ## TexFmt_A1R5G5B5.png
 ![TexFmt_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_format/TexFmt_A1R5G5B5.png)
 ## TexFmt_A1R5G5B5_L.png

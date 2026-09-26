@@ -48,6 +48,8 @@ Bump_map
 ![BumpMap_R16B16_B.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Bump_map/BumpMap_R16B16_B.png)
 ## BumpMap_R16B16_L.png
 ![BumpMap_R16B16_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Bump_map/BumpMap_R16B16_L.png)
+## BumpMap_R16B16_L_B.png
+![BumpMap_R16B16_L_B.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Bump_map/BumpMap_R16B16_L_B.png)
 ## BumpMap_R5G6B5.png
 ![BumpMap_R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Bump_map/BumpMap_R5G6B5.png)
 ## BumpMap_R5G6B5_L.png
