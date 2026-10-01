@@ -12,6 +12,10 @@ Combiner
 ![Independence.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Independence.png)
 ## Mux.png
 ![Mux.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Mux.png)
+## SignedCombinerOps.png
+![SignedCombinerOps.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SignedCombinerOps.png)
+## SignedToUnsignedMapping.png
+![SignedToUnsignedMapping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SignedToUnsignedMapping.png)
 ## SpecialInputs.png
 ![SpecialInputs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SpecialInputs.png)
 ## UnboundTexSampler.png
