@@ -68,6 +68,7 @@ Results
 - [[Surface_pitch|Results-Surface_pitch]]
 - [[Swath_width|Results-Swath_width]]
 - [[Texgen|Results-Texgen]]
+- [[Texgen_normal_map|Results-Texgen_normal_map]]
 - [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]
 - [[TextureWrapMode|Results-TextureWrapMode]]
 - [[Texture_2D_as_cubemap|Results-Texture_2D_as_cubemap]]
