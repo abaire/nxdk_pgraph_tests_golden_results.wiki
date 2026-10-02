@@ -12,6 +12,8 @@ Pixel_shader
 ![DotZW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW.png)
 ## Passthru.png
 ![Passthru.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/Passthru.png)
+## PassthruClamping.png
+![PassthruClamping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/PassthruClamping.png)
 ## StageDependentAlphaRed.png
 ![StageDependentAlphaRed.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/StageDependentAlphaRed.png)
 ## StageDependentGreenBlue.png
