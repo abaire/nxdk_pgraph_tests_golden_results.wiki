@@ -18,5 +18,7 @@ Combiner
 ![SignedToUnsignedMapping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SignedToUnsignedMapping.png)
 ## SpecialInputs.png
 ![SpecialInputs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SpecialInputs.png)
+## TextureDestination.png
+![TextureDestination.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/TextureDestination.png)
 ## UnboundTexSampler.png
 ![UnboundTexSampler.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/UnboundTexSampler.png)
