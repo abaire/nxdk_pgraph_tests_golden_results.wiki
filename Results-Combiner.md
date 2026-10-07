@@ -10,14 +10,22 @@ Combiner
 ![Flags.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Flags.png)
 ## Independence.png
 ![Independence.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Independence.png)
+## InputMappings.png
+![InputMappings.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/InputMappings.png)
 ## Mux.png
 ![Mux.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Mux.png)
+## ShiftClamping.png
+![ShiftClamping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/ShiftClamping.png)
 ## SignedCombinerOps.png
 ![SignedCombinerOps.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SignedCombinerOps.png)
 ## SignedToUnsignedMapping.png
 ![SignedToUnsignedMapping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SignedToUnsignedMapping.png)
 ## SpecialInputs.png
 ![SpecialInputs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SpecialInputs.png)
+## SpecularR0Sum.png
+![SpecularR0Sum.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SpecularR0Sum.png)
+## SpecularR0SumFlags.png
+![SpecularR0SumFlags.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SpecularR0SumFlags.png)
 ## TextureDestination.png
 ![TextureDestination.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/TextureDestination.png)
 ## UnboundTexSampler.png
