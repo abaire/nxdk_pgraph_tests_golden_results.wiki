@@ -1,4 +1,8 @@
 Point_sprite
 ---
+## AlphaMask_FF.png
+![AlphaMask_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/AlphaMask_FF.png)
+## AlphaMask_VS.png
+![AlphaMask_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/AlphaMask_VS.png)
 ## AlphaTest.png
 ![AlphaTest.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/AlphaTest.png)
