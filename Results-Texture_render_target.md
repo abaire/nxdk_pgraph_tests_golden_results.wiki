@@ -1,5 +1,7 @@
 Texture_render_target
 ---
+## A8R8G8B8_R5G6B5_Loop.png
+![A8R8G8B8_R5G6B5_Loop.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_render_target/A8R8G8B8_R5G6B5_Loop.png)
 ## RenderTextureClearLoop.png
 ![RenderTextureClearLoop.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_render_target/RenderTextureClearLoop.png)
 ## RenderTextureLoop.png
