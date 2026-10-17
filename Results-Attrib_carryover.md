@@ -100,6 +100,8 @@ Attrib_carryover
 ![L-w0.5_0.0_0.0_1.0-ia.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/L-w0.5_0.0_0.0_1.0-ia.png)
 ## L-w0.8_0.0_0.0_1.0-ib.png
 ![L-w0.8_0.0_0.0_1.0-ib.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/L-w0.8_0.0_0.0_1.0-ib.png)
+## SquashedDrawArrays.png
+![SquashedDrawArrays.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/SquashedDrawArrays.png)
 ## T-bd0.1_0.0_1.0_1.0-da.png
 ![T-bd0.1_0.0_1.0_1.0-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/T-bd0.1_0.0_1.0_1.0-da.png)
 ## T-bd0.2_0.0_0.6_1.0-ie.png
