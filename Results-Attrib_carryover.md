@@ -1,5 +1,9 @@
 Attrib_carryover
 ---
+## D3DColor-da.png
+![D3DColor-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/D3DColor-da.png)
+## D3DColor-stride0.png
+![D3DColor-stride0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/D3DColor-stride0.png)
 ## L-bd0.1_0.0_1.0_1.0-da.png
 ![L-bd0.1_0.0_1.0_1.0-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/L-bd0.1_0.0_1.0_1.0-da.png)
 ## L-bd0.2_0.0_0.6_1.0-ie.png
