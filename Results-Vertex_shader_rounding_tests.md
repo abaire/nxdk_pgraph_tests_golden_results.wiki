@@ -78,6 +78,28 @@ Vertex_shader_rounding_tests
 ![Geometry_0.9990.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/Geometry_0.9990.png)
 ## Geometry_1.0000.png
 ![Geometry_1.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/Geometry_1.0000.png)
+## OpRounding_ADD.png
+![OpRounding_ADD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_ADD.png)
+## OpRounding_ADDWindow.png
+![OpRounding_ADDWindow.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_ADDWindow.png)
+## OpRounding_DP4.png
+![OpRounding_DP4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_DP4.png)
+## OpRounding_DP4Sum3.png
+![OpRounding_DP4Sum3.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_DP4Sum3.png)
+## OpRounding_DP4SumAB.png
+![OpRounding_DP4SumAB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_DP4SumAB.png)
+## OpRounding_DP4SumAC.png
+![OpRounding_DP4SumAC.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_DP4SumAC.png)
+## OpRounding_MAD.png
+![OpRounding_MAD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_MAD.png)
+## OpRounding_MADExactProduct.png
+![OpRounding_MADExactProduct.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_MADExactProduct.png)
+## OpRounding_MADExactProductWindow.png
+![OpRounding_MADExactProductWindow.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_MADExactProductWindow.png)
+## OpRounding_MADInexactBoth.png
+![OpRounding_MADInexactBoth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_MADInexactBoth.png)
+## OpRounding_MUL.png
+![OpRounding_MUL.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/OpRounding_MUL.png)
 ## ProjAdjacentGeometry_0.0000.png
 ![ProjAdjacentGeometry_0.0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/ProjAdjacentGeometry_0.0000.png)
 ## ProjAdjacentGeometry_0.0010.png
