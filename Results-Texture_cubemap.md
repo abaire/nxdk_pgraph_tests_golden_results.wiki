@@ -4,6 +4,12 @@ Texture_cubemap
 ![Cubemap.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/Cubemap.png)
 ## CubemapZeroVector.png
 ![CubemapZeroVector.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVector.png)
+## CubemapZeroVectorAddressModes.png
+![CubemapZeroVectorAddressModes.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVectorAddressModes.png)
+## CubemapZeroVectorConvolution.png
+![CubemapZeroVectorConvolution.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVectorConvolution.png)
+## CubemapZeroVectorFilters.png
+![CubemapZeroVectorFilters.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVectorFilters.png)
 ## CubemapZeroVectorMipmap_Linear.png
 ![CubemapZeroVectorMipmap_Linear.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVectorMipmap_Linear.png)
 ## CubemapZeroVectorMipmap_LinearWrap.png
