@@ -67,6 +67,7 @@ Results
 - [[Surface_format|Results-Surface_format]]
 - [[Surface_pitch|Results-Surface_pitch]]
 - [[Swath_width|Results-Swath_width]]
+- [[Texcoord_carryover|Results-Texcoord_carryover]]
 - [[Texgen|Results-Texgen]]
 - [[Texgen_normal_map|Results-Texgen_normal_map]]
 - [[Texgen_with_texture_matrix|Results-Texgen_with_texture_matrix]]

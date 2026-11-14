@@ -2,6 +2,8 @@ Texture_cubemap
 ---
 ## Cubemap.png
 ![Cubemap.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/Cubemap.png)
+## CubemapZeroVector.png
+![CubemapZeroVector.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/CubemapZeroVector.png)
 ## Cubemap_q-0.0.png
 ![Cubemap_q-0.0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_cubemap/Cubemap_q-0.0.png)
 ## Cubemap_q-1.0.png
