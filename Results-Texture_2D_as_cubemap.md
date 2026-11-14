@@ -1,5 +1,7 @@
 Texture_2D_as_cubemap
 ---
+## CubemapZeroVector_Bad2D.png
+![CubemapZeroVector_Bad2D.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_2D_as_cubemap/CubemapZeroVector_Bad2D.png)
 ## Cubemap_Bad2D.png
 ![Cubemap_Bad2D.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_2D_as_cubemap/Cubemap_Bad2D.png)
 ## DotReflectDiffuse_Bad2D.png
