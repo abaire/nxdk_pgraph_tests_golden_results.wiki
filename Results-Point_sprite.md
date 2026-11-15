@@ -6,5 +6,7 @@ Point_sprite
 ![AlphaMask_VS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/AlphaMask_VS.png)
 ## AlphaTest.png
 ![AlphaTest.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/AlphaTest.png)
+## LinearTexture.png
+![LinearTexture.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/LinearTexture.png)
 ## PolygonMode_Point.png
 ![PolygonMode_Point.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_sprite/PolygonMode_Point.png)

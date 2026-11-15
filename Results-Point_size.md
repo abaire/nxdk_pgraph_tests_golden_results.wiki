@@ -1,5 +1,7 @@
 Point_size
 ---
+## InsideBeginEnd.png
+![InsideBeginEnd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/InsideBeginEnd.png)
 ## LargestPointSize_FF.png
 ![LargestPointSize_FF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Point_size/LargestPointSize_FF.png)
 ## LargestPointSize_VS.png
