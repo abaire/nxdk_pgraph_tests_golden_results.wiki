@@ -64,3 +64,5 @@ ZMinMaxControl
 ![Ctrl_ZCULL.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZMinMaxControl/Ctrl_ZCULL.png)
 ## Ctrl_ZCULL_IgnW.png
 ![Ctrl_ZCULL_IgnW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZMinMaxControl/Ctrl_ZCULL_IgnW.png)
+## NearPlaneBoundaryPassthrough.png
+![NearPlaneBoundaryPassthrough.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZMinMaxControl/NearPlaneBoundaryPassthrough.png)
