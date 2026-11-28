@@ -10,8 +10,12 @@ Color_zeta_overlap
 ![ColorIntoZeta.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/ColorIntoZeta.png)
 ## ColorIntoZeta_ZB.png
 ![ColorIntoZeta_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/ColorIntoZeta_ZB.png)
+## ColorMaskedZetaOntoColor.png
+![ColorMaskedZetaOntoColor.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/ColorMaskedZetaOntoColor.png)
 ## ColorOntoZetaRebind.png
 ![ColorOntoZetaRebind.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/ColorOntoZetaRebind.png)
+## ReadOnlyZetaOntoColor.png
+![ReadOnlyZetaOntoColor.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/ReadOnlyZetaOntoColor.png)
 ## Swap.png
 ![Swap.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Color_zeta_overlap/Swap.png)
 ## Swap_ZB.png
