@@ -1878,8 +1878,12 @@ Blend_tests
 ![1_SUB_srcRGB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/1_SUB_srcRGB.png)
 ## SignedAdd.png
 ![SignedAdd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAdd.png)
+## SignedAddOrder.png
+![SignedAddOrder.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddOrder.png)
 ## SignedReverseSubtract.png
 ![SignedReverseSubtract.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtract.png)
+## SignedReverseSubtractOrder.png
+![SignedReverseSubtractOrder.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtractOrder.png)
 ## cA_ADD_0.png
 ![cA_ADD_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/cA_ADD_0.png)
 ## cA_ADD_1-cA.png

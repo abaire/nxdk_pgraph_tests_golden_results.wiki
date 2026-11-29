@@ -154,5 +154,21 @@ ZPass_pixel_count
 ![ZPassPointSizeVS-0x0201.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSizeVS-0x0201.png)
 ## ZPassPointSizeVS-0x0201_ZB.png
 ![ZPassPointSizeVS-0x0201_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSizeVS-0x0201_ZB.png)
+## ZPassSignedAdd.png
+![ZPassSignedAdd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedAdd.png)
+## ZPassSignedAddDepth.png
+![ZPassSignedAddDepth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedAddDepth.png)
+## ZPassSignedAddDepth_ZB.png
+![ZPassSignedAddDepth_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedAddDepth_ZB.png)
+## ZPassSignedAdd_ZB.png
+![ZPassSignedAdd_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedAdd_ZB.png)
+## ZPassSignedRevSub.png
+![ZPassSignedRevSub.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedRevSub.png)
+## ZPassSignedRevSubDepth.png
+![ZPassSignedRevSubDepth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedRevSubDepth.png)
+## ZPassSignedRevSubDepth_ZB.png
+![ZPassSignedRevSubDepth_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedRevSubDepth_ZB.png)
+## ZPassSignedRevSub_ZB.png
+![ZPassSignedRevSub_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedRevSub_ZB.png)
 ## ZPass_ZB.png
 ![ZPass_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPass_ZB.png)
