@@ -1878,12 +1878,30 @@ Blend_tests
 ![1_SUB_srcRGB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/1_SUB_srcRGB.png)
 ## SignedAdd.png
 ![SignedAdd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAdd.png)
+## SignedAddDrawArrays.png
+![SignedAddDrawArrays.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddDrawArrays.png)
 ## SignedAddOrder.png
 ![SignedAddOrder.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddOrder.png)
+## SignedAddOverlapDepth.png
+![SignedAddOverlapDepth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddOverlapDepth.png)
+## SignedAddOverlapStencil.png
+![SignedAddOverlapStencil.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddOverlapStencil.png)
+## SignedAddQuadStrip.png
+![SignedAddQuadStrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddQuadStrip.png)
+## SignedAddTriangleFan.png
+![SignedAddTriangleFan.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddTriangleFan.png)
+## SignedAddTriangleStrip.png
+![SignedAddTriangleStrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedAddTriangleStrip.png)
 ## SignedReverseSubtract.png
 ![SignedReverseSubtract.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtract.png)
+## SignedReverseSubtractDrawArrays.png
+![SignedReverseSubtractDrawArrays.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtractDrawArrays.png)
 ## SignedReverseSubtractOrder.png
 ![SignedReverseSubtractOrder.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtractOrder.png)
+## SignedReverseSubtractOverlapDepth.png
+![SignedReverseSubtractOverlapDepth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtractOverlapDepth.png)
+## SignedReverseSubtractOverlapStencil.png
+![SignedReverseSubtractOverlapStencil.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/SignedReverseSubtractOverlapStencil.png)
 ## cA_ADD_0.png
 ![cA_ADD_0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Blend_tests/cA_ADD_0.png)
 ## cA_ADD_1-cA.png
