@@ -2,6 +2,8 @@ Pixel_shader
 ---
 ## BumpEnvMap.png
 ![BumpEnvMap.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/BumpEnvMap.png)
+## BumpEnvMapChannels.png
+![BumpEnvMapChannels.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/BumpEnvMapChannels.png)
 ## BumpEnvMapLuminance.png
 ![BumpEnvMapLuminance.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/BumpEnvMapLuminance.png)
 ## ClipPlane.png
