@@ -44,6 +44,8 @@ Texture_signed_component_tests
 ![BumpEnvFiltered.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/BumpEnvFiltered.png)
 ## BumpEnvLuminance.png
 ![BumpEnvLuminance.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/BumpEnvLuminance.png)
+## BumpEnvLuminanceYB16YA16.png
+![BumpEnvLuminanceYB16YA16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/BumpEnvLuminanceYB16YA16.png)
 ## ColorKey.png
 ![ColorKey.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/ColorKey.png)
 ## ColorKeyFiltered.png
