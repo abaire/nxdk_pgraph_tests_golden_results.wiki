@@ -95,6 +95,7 @@ Results
 - [[Texture_render_update_in_place|Results-Texture_render_update_in_place]]
 - [[Texture_shadow_comparator|Results-Texture_shadow_comparator]]
 - [[Texture_signed_component_tests|Results-Texture_signed_component_tests]]
+- [[Vertex_shader_ILU_precision|Results-Vertex_shader_ILU_precision]]
 - [[Vertex_shader_exceptional_ILU|Results-Vertex_shader_exceptional_ILU]]
 - [[Vertex_shader_exceptional_MAC|Results-Vertex_shader_exceptional_MAC]]
 - [[Vertex_shader_exceptional_MOV|Results-Vertex_shader_exceptional_MOV]]
