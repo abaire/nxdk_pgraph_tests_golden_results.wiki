@@ -14,6 +14,8 @@ Combiner
 ![InputMappings.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/InputMappings.png)
 ## Mux.png
 ![Mux.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/Mux.png)
+## SameDestination.png
+![SameDestination.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/SameDestination.png)
 ## ShiftClamping.png
 ![ShiftClamping.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Combiner/ShiftClamping.png)
 ## SignedCombinerOps.png
