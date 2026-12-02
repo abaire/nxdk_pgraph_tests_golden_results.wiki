@@ -1,5 +1,13 @@
 Texture_filter
 ---
+## Convolution2DKernel.png
+![Convolution2DKernel.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel.png)
+## Convolution2DKernel_X8Y9.png
+![Convolution2DKernel_X8Y9.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel_X8Y9.png)
+## Convolution2DKernel_X9Y8.png
+![Convolution2DKernel_X9Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel_X9Y8.png)
+## Convolution2DKernel_X9Y9.png
+![Convolution2DKernel_X9Y9.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel_X9Y9.png)
 ## Filter_A1R5G5B5.png
 ![Filter_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Filter_A1R5G5B5.png)
 ## Filter_A1R5G5B5_L.png
