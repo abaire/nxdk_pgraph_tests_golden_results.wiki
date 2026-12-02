@@ -85,6 +85,7 @@ Results
 - [[Texture_border|Results-Texture_border]]
 - [[Texture_border_color|Results-Texture_border_color]]
 - [[Texture_cubemap|Results-Texture_cubemap]]
+- [[Texture_filter|Results-Texture_filter]]
 - [[Texture_format|Results-Texture_format]]
 - [[Texture_palette|Results-Texture_palette]]
 - [[Texture_perspective|Results-Texture_perspective]]

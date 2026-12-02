@@ -90,6 +90,10 @@ Texture_signed_component_tests
 ![PaletteSigned.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/PaletteSigned.png)
 ## RenderToTexture.png
 ![RenderToTexture.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/RenderToTexture.png)
+## SignedFilter_R16B16.png
+![SignedFilter_R16B16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/SignedFilter_R16B16.png)
+## SignedFilter_Y16.png
+![SignedFilter_Y16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/SignedFilter_Y16.png)
 ## txt_A8R8G8B8_ADD.png
 ![txt_A8R8G8B8_ADD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/txt_A8R8G8B8_ADD.png)
 ## txt_A8R8G8B8_SADD.png
