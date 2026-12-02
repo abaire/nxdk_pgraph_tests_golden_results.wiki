@@ -2,6 +2,12 @@ Lighting_accumulation
 ---
 ## All.png
 ![All.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_accumulation/All.png)
+## ColorPrecision-Base00.png
+![ColorPrecision-Base00.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_accumulation/ColorPrecision-Base00.png)
+## ColorPrecision-Base80.png
+![ColorPrecision-Base80.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_accumulation/ColorPrecision-Base80.png)
+## ColorPrecision-HalfStep.png
+![ColorPrecision-HalfStep.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_accumulation/ColorPrecision-HalfStep.png)
 ## Directional-2.png
 ![Directional-2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_accumulation/Directional-2.png)
 ## Directional-4.png
