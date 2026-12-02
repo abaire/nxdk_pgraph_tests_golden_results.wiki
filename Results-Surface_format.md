@@ -1,5 +1,17 @@
 Surface_format
 ---
+## Dither_R5G6B5_Off.png
+![Dither_R5G6B5_Off.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_R5G6B5_Off.png)
+## Dither_R5G6B5_On.png
+![Dither_R5G6B5_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_R5G6B5_On.png)
+## Dither_X1R5G5B5_Off.png
+![Dither_X1R5G5B5_Off.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_X1R5G5B5_Off.png)
+## Dither_X1R5G5B5_On.png
+![Dither_X1R5G5B5_On.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_X1R5G5B5_On.png)
+## DstExpand_R5G6B5.png
+![DstExpand_R5G6B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/DstExpand_R5G6B5.png)
+## DstExpand_X1R5G5B5.png
+![DstExpand_X1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/DstExpand_X1R5G5B5.png)
 ## Fmt_A8R8G8B8.png
 ![Fmt_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Fmt_A8R8G8B8.png)
 ## Fmt_B8.png
