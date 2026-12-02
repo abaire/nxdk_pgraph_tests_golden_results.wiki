@@ -1,5 +1,27 @@
 W_param
 ---
+## corner_w_ff_fixed_w-1.png
+![corner_w_ff_fixed_w-1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w-1.png)
+## corner_w_ff_fixed_w-2^-20.png
+![corner_w_ff_fixed_w-2^-20.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w-2%5E-20.png)
+## corner_w_ff_fixed_w1.png
+![corner_w_ff_fixed_w1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w1.png)
+## corner_w_ff_fixed_w2^-20.png
+![corner_w_ff_fixed_w2^-20.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w2%5E-20.png)
+## corner_w_ff_fixed_w2^-40.png
+![corner_w_ff_fixed_w2^-40.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w2%5E-40.png)
+## corner_w_ff_fixed_w2^-64.png
+![corner_w_ff_fixed_w2^-64.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_fixed_w2%5E-64.png)
+## corner_w_ff_scaled_w2^-20.png
+![corner_w_ff_scaled_w2^-20.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_scaled_w2%5E-20.png)
+## corner_w_ff_scaled_w2^-40.png
+![corner_w_ff_scaled_w2^-40.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_ff_scaled_w2%5E-40.png)
+## corner_w_prog_w1.png
+![corner_w_prog_w1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_prog_w1.png)
+## corner_w_prog_w2^-20.png
+![corner_w_prog_w2^-20.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_prog_w2%5E-20.png)
+## corner_w_prog_w2^-40.png
+![corner_w_prog_w2^-40.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/corner_w_prog_w2%5E-40.png)
 ## ff_w_zero__bitri.png
 ![ff_w_zero__bitri.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/ff_w_zero__bitri.png)
 ## ff_w_zero__bitri_tex_persp.png

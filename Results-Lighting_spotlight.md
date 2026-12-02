@@ -16,6 +16,12 @@ Lighting_spotlight
 ![AtFixed_10.000000_0.000000_0.000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/AtFixed_10.000000_0.000000_0.000000.png)
 ## AtFixed_2.000000_0.000000_0.000000.png
 ![AtFixed_2.000000_0.000000_0.000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/AtFixed_2.000000_0.000000_0.000000.png)
+## AttenSpotEdge_C0.png
+![AttenSpotEdge_C0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/AttenSpotEdge_C0.png)
+## AttenSpotScale_Finite.png
+![AttenSpotScale_Finite.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/AttenSpotScale_Finite.png)
+## AttenSpotScale_Inf.png
+![AttenSpotScale_Inf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/AttenSpotScale_Inf.png)
 ## FoFixed_-0.000244_0.500122_0.499634.png
 ![FoFixed_-0.000244_0.500122_0.499634.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_spotlight/FoFixed_-0.000244_0.500122_0.499634.png)
 ## FoFixed_-0.170208_-0.855843_1.685635.png

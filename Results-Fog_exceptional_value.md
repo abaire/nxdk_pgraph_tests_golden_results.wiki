@@ -48,6 +48,8 @@ Fog_exceptional_value
 ![FogExc-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/FogExc-linear_abs-planar.png)
 ## FogExc-linear_abs-spec_alpha.png
 ![FogExc-linear_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/FogExc-linear_abs-spec_alpha.png)
+## FogQuant-linear.png
+![FogQuant-linear.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/FogQuant-linear.png)
 ## INF-FogExc-exp-abs_planar.png
 ![INF-FogExc-exp-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/INF-FogExc-exp-abs_planar.png)
 ## INF-FogExc-exp-fog_x.png
@@ -96,6 +98,8 @@ Fog_exceptional_value
 ![INF-FogExc-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/INF-FogExc-linear_abs-planar.png)
 ## INF-FogExc-linear_abs-spec_alpha.png
 ![INF-FogExc-linear_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/INF-FogExc-linear_abs-spec_alpha.png)
+## InfNaNMul-fog_x.png
+![InfNaNMul-fog_x.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/InfNaNMul-fog_x.png)
 ## NaN-FogExc-exp-abs_planar.png
 ![NaN-FogExc-exp-abs_planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/NaN-FogExc-exp-abs_planar.png)
 ## NaN-FogExc-exp-fog_x.png
