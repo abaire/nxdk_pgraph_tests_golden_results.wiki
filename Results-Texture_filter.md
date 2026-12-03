@@ -8,6 +8,22 @@ Texture_filter
 ![Convolution2DKernel_X9Y8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel_X9Y8.png)
 ## Convolution2DKernel_X9Y9.png
 ![Convolution2DKernel_X9Y9.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Convolution2DKernel_X9Y9.png)
+## FilterTie_A8R8G8B8.png
+![FilterTie_A8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_A8R8G8B8.png)
+## FilterTie_A8R8G8B8_L.png
+![FilterTie_A8R8G8B8_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_A8R8G8B8_L.png)
+## FilterTie_A8R8G8B8_Signed.png
+![FilterTie_A8R8G8B8_Signed.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_A8R8G8B8_Signed.png)
+## FilterTie_Y16.png
+![FilterTie_Y16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_Y16.png)
+## FilterTie_Y16_L.png
+![FilterTie_Y16_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_Y16_L.png)
+## FilterTie_YB16YA16.png
+![FilterTie_YB16YA16.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_YB16YA16.png)
+## FilterTie_YB16YA16_L.png
+![FilterTie_YB16YA16_L.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_YB16YA16_L.png)
+## FilterTie_YB16YA16_Signed.png
+![FilterTie_YB16YA16_Signed.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/FilterTie_YB16YA16_Signed.png)
 ## Filter_A1R5G5B5.png
 ![Filter_A1R5G5B5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_filter/Filter_A1R5G5B5.png)
 ## Filter_A1R5G5B5_L.png
