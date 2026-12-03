@@ -230,10 +230,18 @@ W_param
 ![rcc_w_zero_inf__z4.00.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/rcc_w_zero_inf__z4.00.png)
 ## rcc_w_zero_inf__zinf.png
 ![rcc_w_zero_inf__zinf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/rcc_w_zero_inf__zinf.png)
+## w_all_neg_join_tstrip.png
+![w_all_neg_join_tstrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_all_neg_join_tstrip.png)
 ## w_gaps.png
 ![w_gaps.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_gaps.png)
 ## w_gaps_tex_persp.png
 ![w_gaps_tex_persp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_gaps_tex_persp.png)
+## w_mixed_join_tfan.png
+![w_mixed_join_tfan.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_mixed_join_tfan.png)
+## w_mixed_join_tlist.png
+![w_mixed_join_tlist.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_mixed_join_tlist.png)
+## w_mixed_join_tstrip.png
+![w_mixed_join_tstrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_mixed_join_tstrip.png)
 ## w_neg_strip.png
 ![w_neg_strip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_neg_strip.png)
 ## w_neg_strip_tex_persp.png
