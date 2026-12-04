@@ -232,6 +232,10 @@ W_param
 ![rcc_w_zero_inf__zinf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/rcc_w_zero_inf__zinf.png)
 ## w_all_neg_join_tstrip.png
 ![w_all_neg_join_tstrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_all_neg_join_tstrip.png)
+## w_far_vertex_first_ff.png
+![w_far_vertex_first_ff.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_far_vertex_first_ff.png)
+## w_far_vertex_first_prog.png
+![w_far_vertex_first_prog.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_far_vertex_first_prog.png)
 ## w_gaps.png
 ![w_gaps.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_gaps.png)
 ## w_gaps_tex_persp.png

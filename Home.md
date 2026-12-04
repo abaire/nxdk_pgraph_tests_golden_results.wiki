@@ -39,6 +39,7 @@ Results
 - [[Front_face|Results-Front_face]]
 - [[High_vertex_count|Results-High_vertex_count]]
 - [[Image_blit|Results-Image_blit]]
+- [[Inline_array_attribute_alignment|Results-Inline_array_attribute_alignment]]
 - [[Inline_array_size_mismatch|Results-Inline_array_size_mismatch]]
 - [[Lighting_Two_Sided|Results-Lighting_Two_Sided]]
 - [[Lighting_accumulation|Results-Lighting_accumulation]]
