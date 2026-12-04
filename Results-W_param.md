@@ -250,3 +250,9 @@ W_param
 ![w_pos_strip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_pos_strip.png)
 ## w_pos_strip_tex_persp.png
 ![w_pos_strip_tex_persp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_pos_strip_tex_persp.png)
+## w_zero_len_line_list.png
+![w_zero_len_line_list.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_zero_len_line_list.png)
+## w_zero_len_line_strip.png
+![w_zero_len_line_strip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_zero_len_line_strip.png)
+## w_zero_len_poly_line.png
+![w_zero_len_poly_line.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_zero_len_poly_line.png)
