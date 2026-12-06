@@ -44,6 +44,20 @@ Surface_alpha
 ![DstAlphaAsDst_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/DstAlphaAsDst_X_ZRGB8.png)
 ## FormatSwitch.png
 ![FormatSwitch.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/FormatSwitch.png)
+## LogicOp_ARGB8.png
+![LogicOp_ARGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_ARGB8.png)
+## LogicOp_XA_O1A7RGB8.png
+![LogicOp_XA_O1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_XA_O1A7RGB8.png)
+## LogicOp_XA_Z1A7RGB8.png
+![LogicOp_XA_Z1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_XA_Z1A7RGB8.png)
+## LogicOp_X_O1RGB5.png
+![LogicOp_X_O1RGB5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_O1RGB5.png)
+## LogicOp_X_ORGB8.png
+![LogicOp_X_ORGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_ORGB8.png)
+## LogicOp_X_Z1RGB5.png
+![LogicOp_X_Z1RGB5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_Z1RGB5.png)
+## LogicOp_X_ZRGB8.png
+![LogicOp_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_ZRGB8.png)
 ## Reinterpret.png
 ![Reinterpret.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/Reinterpret.png)
 ## SatAsDst_ARGB8.png
