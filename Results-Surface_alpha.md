@@ -26,6 +26,12 @@ Surface_alpha
 ![Backbuffer_X_ORGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/Backbuffer_X_ORGB8.png)
 ## Backbuffer_X_ZRGB8.png
 ![Backbuffer_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/Backbuffer_X_ZRGB8.png)
+## DepthStencil_ARGB8.png
+![DepthStencil_ARGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/DepthStencil_ARGB8.png)
+## DepthStencil_X_ORGB8.png
+![DepthStencil_X_ORGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/DepthStencil_X_ORGB8.png)
+## DepthStencil_X_ZRGB8.png
+![DepthStencil_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/DepthStencil_X_ZRGB8.png)
 ## DstAlphaAsDst_ARGB8.png
 ![DstAlphaAsDst_ARGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/DstAlphaAsDst_ARGB8.png)
 ## DstAlphaAsDst_R5G6B5.png
@@ -58,6 +64,16 @@ Surface_alpha
 ![LogicOp_X_Z1RGB5.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_Z1RGB5.png)
 ## LogicOp_X_ZRGB8.png
 ![LogicOp_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/LogicOp_X_ZRGB8.png)
+## PartialClear_ARGB8.png
+![PartialClear_ARGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/PartialClear_ARGB8.png)
+## PartialClear_XA_O1A7RGB8.png
+![PartialClear_XA_O1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/PartialClear_XA_O1A7RGB8.png)
+## PartialClear_XA_Z1A7RGB8.png
+![PartialClear_XA_Z1A7RGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/PartialClear_XA_Z1A7RGB8.png)
+## PartialClear_X_ORGB8.png
+![PartialClear_X_ORGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/PartialClear_X_ORGB8.png)
+## PartialClear_X_ZRGB8.png
+![PartialClear_X_ZRGB8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/PartialClear_X_ZRGB8.png)
 ## Reinterpret.png
 ![Reinterpret.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_alpha/Reinterpret.png)
 ## SatAsDst_ARGB8.png
