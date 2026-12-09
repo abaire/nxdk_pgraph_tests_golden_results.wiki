@@ -1,5 +1,9 @@
 Attrib_carryover
 ---
+## CMPColor-da.png
+![CMPColor-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/CMPColor-da.png)
+## CMPColor-stride0.png
+![CMPColor-stride0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/CMPColor-stride0.png)
 ## D3DColor-da.png
 ![D3DColor-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/D3DColor-da.png)
 ## D3DColor-stride0.png
@@ -100,6 +104,18 @@ Attrib_carryover
 ![L-w0.5_0.0_0.0_1.0-ia.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/L-w0.5_0.0_0.0_1.0-ia.png)
 ## L-w0.8_0.0_0.0_1.0-ib.png
 ![L-w0.8_0.0_0.0_1.0-ib.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/L-w0.8_0.0_0.0_1.0-ib.png)
+## OGLColor-da.png
+![OGLColor-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/OGLColor-da.png)
+## OGLColor-stride0.png
+![OGLColor-stride0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/OGLColor-stride0.png)
+## S1Color-da.png
+![S1Color-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/S1Color-da.png)
+## S1Color-stride0.png
+![S1Color-stride0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/S1Color-stride0.png)
+## S32KColor-da.png
+![S32KColor-da.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/S32KColor-da.png)
+## S32KColor-stride0.png
+![S32KColor-stride0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/S32KColor-stride0.png)
 ## SquashedDrawArrays.png
 ![SquashedDrawArrays.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Attrib_carryover/SquashedDrawArrays.png)
 ## T-bd0.1_0.0_1.0_1.0-da.png
