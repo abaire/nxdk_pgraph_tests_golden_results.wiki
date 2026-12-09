@@ -166,6 +166,14 @@ ZPass_pixel_count
 ![ZPassPointSizeVS-0x0201.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSizeVS-0x0201.png)
 ## ZPassPointSizeVS-0x0201_ZB.png
 ![ZPassPointSizeVS-0x0201_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSizeVS-0x0201_ZB.png)
+## ZPassPointSprite.png
+![ZPassPointSprite.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSprite.png)
+## ZPassPointSpriteAlphaTest.png
+![ZPassPointSpriteAlphaTest.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSpriteAlphaTest.png)
+## ZPassPointSpriteAlphaTest_ZB.png
+![ZPassPointSpriteAlphaTest_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSpriteAlphaTest_ZB.png)
+## ZPassPointSprite_ZB.png
+![ZPassPointSprite_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassPointSprite_ZB.png)
 ## ZPassSignedAdd.png
 ![ZPassSignedAdd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassSignedAdd.png)
 ## ZPassSignedAddDepth.png
