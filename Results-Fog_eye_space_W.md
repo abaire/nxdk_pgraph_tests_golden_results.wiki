@@ -1,9 +1,17 @@
 Fog_eye_space_W
 ---
+## ConstEyePlaneW.png
+![ConstEyePlaneW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePlaneW.png)
 ## ConstEyePos-lin.png
 ![ConstEyePos-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePos-lin.png)
+## ConstEyePosAbs.png
+![ConstEyePosAbs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePosAbs.png)
+## ConstEyePosExp.png
+![ConstEyePosExp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePosExp.png)
 ## ConstEyePosSign-lin.png
 ![ConstEyePosSign-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePosSign-lin.png)
+## FogCoordFF.png
+![FogCoordFF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/FogCoordFF.png)
 ## MVProjective-abs_planar-exp.png
 ![MVProjective-abs_planar-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/MVProjective-abs_planar-exp.png)
 ## MVProjective-abs_planar-exp2.png
@@ -58,6 +66,8 @@ Fog_eye_space_W
 ![MVZeroW-radial-exp2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/MVZeroW-radial-exp2.png)
 ## MVZeroW-radial-lin.png
 ![MVZeroW-radial-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/MVZeroW-radial-lin.png)
+## SpecAlphaFF.png
+![SpecAlphaFF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/SpecAlphaFF.png)
 ## VertexW-abs_planar-exp.png
 ![VertexW-abs_planar-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/VertexW-abs_planar-exp.png)
 ## VertexW-abs_planar-exp2.png
