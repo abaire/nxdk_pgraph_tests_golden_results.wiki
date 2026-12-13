@@ -2,6 +2,14 @@ ZPass_pixel_count
 ---
 ## ZPass.png
 ![ZPass.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPass.png)
+## ZPassClipBaseline.png
+![ZPassClipBaseline.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassClipBaseline.png)
+## ZPassClipSurface.png
+![ZPassClipSurface.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassClipSurface.png)
+## ZPassClipWindowExcl.png
+![ZPassClipWindowExcl.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassClipWindowExcl.png)
+## ZPassClipWindowIncl.png
+![ZPassClipWindowIncl.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassClipWindowIncl.png)
 ## ZPassLineWidth-0x0000.png
 ![ZPassLineWidth-0x0000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/ZPass_pixel_count/ZPassLineWidth-0x0000.png)
 ## ZPassLineWidth-0x0000_ZB.png

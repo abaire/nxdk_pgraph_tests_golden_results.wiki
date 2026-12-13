@@ -1,9 +1,15 @@
 Image_blit
 ---
+## BlendAndBetas_X8R8G8B8.png
+![BlendAndBetas_X8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/BlendAndBetas_X8R8G8B8.png)
+## BlendAndBetas_Z8R8G8B8.png
+![BlendAndBetas_Z8R8G8B8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/BlendAndBetas_Z8R8G8B8.png)
 ## BlitBeyondWidth.png
 ![BlitBeyondWidth.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/BlitBeyondWidth.png)
 ## BlitRenderBlit.png
 ![BlitRenderBlit.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/BlitRenderBlit.png)
+## Clip.png
+![Clip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Clip.png)
 ## DirtyOverlappedDestSurf.png
 ![DirtyOverlappedDestSurf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/DirtyOverlappedDestSurf.png)
 ## ImgBlt_BLENDAND_XRGB_B00000000.png
@@ -66,6 +72,14 @@ Image_blit
 ![ImgBlt_SRCCOPY_XRGB_B00000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_SRCCOPY_XRGB_B00000000.png)
 ## ImgBlt_SRCCOPY_ZRGB_B00000000.png
 ![ImgBlt_SRCCOPY_ZRGB_B00000000.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/ImgBlt_SRCCOPY_ZRGB_B00000000.png)
+## Op_BLENDAND.png
+![Op_BLENDAND.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Op_BLENDAND.png)
+## Op_BLENDANDPRE.png
+![Op_BLENDANDPRE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Op_BLENDANDPRE.png)
+## Op_SRCCOPY.png
+![Op_SRCCOPY.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Op_SRCCOPY.png)
+## Op_SRCCOPYPRE.png
+![Op_SRCCOPYPRE.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Op_SRCCOPYPRE.png)
 ## OverlapFIFO.png
 ![OverlapFIFO.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/OverlapFIFO.png)
 ## Overlap_BL_Inside.png

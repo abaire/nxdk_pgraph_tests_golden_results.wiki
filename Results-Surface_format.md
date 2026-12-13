@@ -1,5 +1,11 @@
 Surface_format
 ---
+## Dither_Anchor.png
+![Dither_Anchor.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_Anchor.png)
+## Dither_Blend_Model.png
+![Dither_Blend_Model.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_Blend_Model.png)
+## Dither_Opaque_Ranges.png
+![Dither_Opaque_Ranges.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_Opaque_Ranges.png)
 ## Dither_R5G6B5_Off.png
 ![Dither_R5G6B5_Off.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Surface_format/Dither_R5G6B5_Off.png)
 ## Dither_R5G6B5_On.png

@@ -4,6 +4,12 @@ Antialiasing_tests
 ![AAOnThenOffCPUWrite.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/AAOnThenOffCPUWrite.png)
 ## CPUWriteIgnoresSurfaceConfig.png
 ![CPUWriteIgnoresSurfaceConfig.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/CPUWriteIgnoresSurfaceConfig.png)
+## ClearCenter1.png
+![ClearCenter1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/ClearCenter1.png)
+## ClearCenterCorner2.png
+![ClearCenterCorner2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/ClearCenterCorner2.png)
+## ClearSquareOffset4.png
+![ClearSquareOffset4.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/ClearSquareOffset4.png)
 ## CompositeBlurCenter1.png
 ![CompositeBlurCenter1.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Antialiasing_tests/CompositeBlurCenter1.png)
 ## CompositeBlurCenterCorner2.png

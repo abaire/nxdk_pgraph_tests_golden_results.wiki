@@ -2,6 +2,8 @@ Logic_op
 ---
 ## BlendPrecedence.png
 ![BlendPrecedence.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Logic_op/BlendPrecedence.png)
+## BlendPrecedenceSignedAdd.png
+![BlendPrecedenceSignedAdd.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Logic_op/BlendPrecedenceSignedAdd.png)
 ## NoopDepthStencil.png
 ![NoopDepthStencil.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Logic_op/NoopDepthStencil.png)
 ## Op_AND.png
