@@ -1,5 +1,9 @@
 Fog_eye_space_W
 ---
+## ConstEyeGradExp.png
+![ConstEyeGradExp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyeGradExp.png)
+## ConstEyeGradient.png
+![ConstEyeGradient.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyeGradient.png)
 ## ConstEyePlaneW.png
 ![ConstEyePlaneW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePlaneW.png)
 ## ConstEyePos-lin.png
