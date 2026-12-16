@@ -54,6 +54,10 @@ Texture_signed_component_tests
 ![ConvolutionDomain.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/ConvolutionDomain.png)
 ## DotST.png
 ![DotST.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/DotST.png)
+## DotSTHiLoHemi.png
+![DotSTHiLoHemi.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/DotSTHiLoHemi.png)
+## DotSTHiLoHemiSigned.png
+![DotSTHiLoHemiSigned.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/DotSTHiLoHemiSigned.png)
 ## FilterDomain.png
 ![FilterDomain.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/FilterDomain.png)
 ## Fmt_A1R5G5B5.png

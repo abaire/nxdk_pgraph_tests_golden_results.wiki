@@ -12,6 +12,38 @@ Pixel_shader
 ![DotST.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotST.png)
 ## DotZW.png
 ![DotZW.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW.png)
+## DotZW_HILOHemi_A8R8G8B8_Neg.png
+![DotZW_HILOHemi_A8R8G8B8_Neg.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_Neg.png)
+## DotZW_HILOHemi_A8R8G8B8_NegS.png
+![DotZW_HILOHemi_A8R8G8B8_NegS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_NegS.png)
+## DotZW_HILOHemi_A8R8G8B8_NegS_ZB.png
+![DotZW_HILOHemi_A8R8G8B8_NegS_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_NegS_ZB.png)
+## DotZW_HILOHemi_A8R8G8B8_Neg_ZB.png
+![DotZW_HILOHemi_A8R8G8B8_Neg_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_Neg_ZB.png)
+## DotZW_HILOHemi_A8R8G8B8_Pos.png
+![DotZW_HILOHemi_A8R8G8B8_Pos.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_Pos.png)
+## DotZW_HILOHemi_A8R8G8B8_PosS.png
+![DotZW_HILOHemi_A8R8G8B8_PosS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_PosS.png)
+## DotZW_HILOHemi_A8R8G8B8_PosS_ZB.png
+![DotZW_HILOHemi_A8R8G8B8_PosS_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_PosS_ZB.png)
+## DotZW_HILOHemi_A8R8G8B8_Pos_ZB.png
+![DotZW_HILOHemi_A8R8G8B8_Pos_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_A8R8G8B8_Pos_ZB.png)
+## DotZW_HILOHemi_YB16YA16_Neg.png
+![DotZW_HILOHemi_YB16YA16_Neg.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_Neg.png)
+## DotZW_HILOHemi_YB16YA16_NegS.png
+![DotZW_HILOHemi_YB16YA16_NegS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_NegS.png)
+## DotZW_HILOHemi_YB16YA16_NegS_ZB.png
+![DotZW_HILOHemi_YB16YA16_NegS_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_NegS_ZB.png)
+## DotZW_HILOHemi_YB16YA16_Neg_ZB.png
+![DotZW_HILOHemi_YB16YA16_Neg_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_Neg_ZB.png)
+## DotZW_HILOHemi_YB16YA16_Pos.png
+![DotZW_HILOHemi_YB16YA16_Pos.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_Pos.png)
+## DotZW_HILOHemi_YB16YA16_PosS.png
+![DotZW_HILOHemi_YB16YA16_PosS.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_PosS.png)
+## DotZW_HILOHemi_YB16YA16_PosS_ZB.png
+![DotZW_HILOHemi_YB16YA16_PosS_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_PosS_ZB.png)
+## DotZW_HILOHemi_YB16YA16_Pos_ZB.png
+![DotZW_HILOHemi_YB16YA16_Pos_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILOHemi_YB16YA16_Pos_ZB.png)
 ## DotZW_HILO_A8B8G8R8.png
 ![DotZW_HILO_A8B8G8R8.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Pixel_shader/DotZW_HILO_A8B8G8R8.png)
 ## DotZW_HILO_A8B8G8R8_ZB.png
