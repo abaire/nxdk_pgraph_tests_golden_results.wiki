@@ -230,6 +230,8 @@ W_param
 ![rcc_w_zero_inf__z4.00.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/rcc_w_zero_inf__z4.00.png)
 ## rcc_w_zero_inf__zinf.png
 ![rcc_w_zero_inf__zinf.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/rcc_w_zero_inf__zinf.png)
+## tiny_w_readout.png
+![tiny_w_readout.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/tiny_w_readout.png)
 ## w_all_neg_join_tstrip.png
 ![w_all_neg_join_tstrip.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_param/w_all_neg_join_tstrip.png)
 ## w_far_vertex_first_ff.png

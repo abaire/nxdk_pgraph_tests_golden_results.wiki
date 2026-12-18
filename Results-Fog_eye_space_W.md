@@ -14,6 +14,8 @@ Fog_eye_space_W
 ![ConstEyePosExp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePosExp.png)
 ## ConstEyePosSign-lin.png
 ![ConstEyePosSign-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/ConstEyePosSign-lin.png)
+## FactorCurves.png
+![FactorCurves.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/FactorCurves.png)
 ## FogCoordFF.png
 ![FogCoordFF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_eye_space_W/FogCoordFF.png)
 ## MVProjective-abs_planar-exp.png

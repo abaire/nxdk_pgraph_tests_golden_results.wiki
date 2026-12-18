@@ -22,6 +22,8 @@ Texture_projective_2D
 ![ExplicitQ_PositiveGradient_Quad.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_projective_2D/ExplicitQ_PositiveGradient_Quad.png)
 ## ExplicitQ_UniformSigns.png
 ![ExplicitQ_UniformSigns.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_projective_2D/ExplicitQ_UniformSigns.png)
+## ExplicitQ_UnitRatio.png
+![ExplicitQ_UnitRatio.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_projective_2D/ExplicitQ_UnitRatio.png)
 ## ExplicitQ_VerticalCross_Bitri.png
 ![ExplicitQ_VerticalCross_Bitri.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_projective_2D/ExplicitQ_VerticalCross_Bitri.png)
 ## ExplicitQ_VerticalCross_Quad.png

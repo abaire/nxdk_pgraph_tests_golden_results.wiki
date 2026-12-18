@@ -32,6 +32,12 @@ W_buffering
 ![OffsetRef_ClipTop3.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/OffsetRef_ClipTop3.png)
 ## OffsetRef_ClipTop3_ZB.png
 ![OffsetRef_ClipTop3_ZB.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/OffsetRef_ClipTop3_ZB.png)
+## OffsetSetup_RoofSplit.png
+![OffsetSetup_RoofSplit.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/OffsetSetup_RoofSplit.png)
+## OffsetSetup_Shape.png
+![OffsetSetup_Shape.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/OffsetSetup_Shape.png)
+## OffsetSetup_Subpixel.png
+![OffsetSetup_Subpixel.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/OffsetSetup_Subpixel.png)
 ## WBuf16D_FloorQuad_V0_ZB0_ZS0.png
 ![WBuf16D_FloorQuad_V0_ZB0_ZS0.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/W_buffering/WBuf16D_FloorQuad_V0_ZB0_ZS0.png)
 ## WBuf16D_FloorQuad_V0_ZB0_ZS0_ZB.png

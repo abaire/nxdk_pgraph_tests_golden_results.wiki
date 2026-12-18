@@ -80,3 +80,5 @@ Depth_Clamp
 ![depth_equal_WBuf_Ofs3.015.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Depth_Clamp/depth_equal_WBuf_Ofs3.015.png)
 ## depth_equal_WBuf_Ofs3.216.png
 ![depth_equal_WBuf_Ofs3.216.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Depth_Clamp/depth_equal_WBuf_Ofs3.216.png)
+## huge_z_vertex.png
+![huge_z_vertex.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Depth_Clamp/huge_z_vertex.png)
