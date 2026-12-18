@@ -98,3 +98,5 @@ Image_blit
 ![Overlap_TR_Inside.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Overlap_TR_Inside.png)
 ## Overlap_TR_Outside.png
 ![Overlap_TR_Outside.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/Overlap_TR_Outside.png)
+## PremultBeta4Channels.png
+![PremultBeta4Channels.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Image_blit/PremultBeta4Channels.png)

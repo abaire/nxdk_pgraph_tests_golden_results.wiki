@@ -32,3 +32,5 @@ Alpha_func
 ![AlphaFuncNotEqual_Disabled.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaFuncNotEqual_Disabled.png)
 ## AlphaFuncNotEqual_Enabled.png
 ![AlphaFuncNotEqual_Enabled.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaFuncNotEqual_Enabled.png)
+## AlphaRampPlacement.png
+![AlphaRampPlacement.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampPlacement.png)

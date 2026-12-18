@@ -8,3 +8,9 @@ High_vertex_count
 ![HighVtxCount-inlinebuffers.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/High_vertex_count/HighVtxCount-inlinebuffers.png)
 ## HighVtxCount-inlineelements.png
 ![HighVtxCount-inlineelements.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/High_vertex_count/HighVtxCount-inlineelements.png)
+## LongPrimitives-inlinearrays.png
+![LongPrimitives-inlinearrays.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/High_vertex_count/LongPrimitives-inlinearrays.png)
+## LongPrimitives-inlinebuffers.png
+![LongPrimitives-inlinebuffers.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/High_vertex_count/LongPrimitives-inlinebuffers.png)
+## LongPrimitives-inlineelements.png
+![LongPrimitives-inlineelements.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/High_vertex_count/LongPrimitives-inlineelements.png)

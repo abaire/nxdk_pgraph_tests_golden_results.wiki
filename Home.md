@@ -15,6 +15,7 @@ Results
 - [[Bump_map|Results-Bump_map]]
 - [[Clear|Results-Clear]]
 - [[Color_Zeta_Disable|Results-Color_Zeta_Disable]]
+- [[Color_interpolation|Results-Color_interpolation]]
 - [[Color_key|Results-Color_key]]
 - [[Color_mask_blend|Results-Color_mask_blend]]
 - [[Color_space_convert|Results-Color_space_convert]]
