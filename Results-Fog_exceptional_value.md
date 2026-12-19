@@ -196,3 +196,31 @@ Fog_exceptional_value
 ![RCP-FogExc-linear_abs-planar.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-planar.png)
 ## RCP-FogExc-linear_abs-spec_alpha.png
 ![RCP-FogExc-linear_abs-spec_alpha.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/RCP-FogExc-linear_abs-spec_alpha.png)
+## VshFogBigW-exp.png
+![VshFogBigW-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogBigW-exp.png)
+## VshFogBigW-linear.png
+![VshFogBigW-linear.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogBigW-linear.png)
+## VshFogMix-exp.png
+![VshFogMix-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-exp.png)
+## VshFogMix-exp2.png
+![VshFogMix-exp2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-exp2.png)
+## VshFogMix-exp2_abs.png
+![VshFogMix-exp2_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-exp2_abs.png)
+## VshFogMix-exp_abs.png
+![VshFogMix-exp_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-exp_abs.png)
+## VshFogMix-linear.png
+![VshFogMix-linear.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-linear.png)
+## VshFogMix-linear_abs.png
+![VshFogMix-linear_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix-linear_abs.png)
+## VshFogMix0-exp.png
+![VshFogMix0-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-exp.png)
+## VshFogMix0-exp2.png
+![VshFogMix0-exp2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-exp2.png)
+## VshFogMix0-exp2_abs.png
+![VshFogMix0-exp2_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-exp2_abs.png)
+## VshFogMix0-exp_abs.png
+![VshFogMix0-exp_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-exp_abs.png)
+## VshFogMix0-linear.png
+![VshFogMix0-linear.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-linear.png)
+## VshFogMix0-linear_abs.png
+![VshFogMix0-linear_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_exceptional_value/VshFogMix0-linear_abs.png)

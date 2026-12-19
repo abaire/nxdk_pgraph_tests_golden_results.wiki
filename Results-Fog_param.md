@@ -108,3 +108,15 @@ Fog_param
 ![FogZeroBias-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/FogZeroBias-lin.png)
 ## FogZeroBias-lin_abs.png
 ![FogZeroBias-lin_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/FogZeroBias-lin_abs.png)
+## VshFogGrad-exp.png
+![VshFogGrad-exp.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-exp.png)
+## VshFogGrad-exp2.png
+![VshFogGrad-exp2.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-exp2.png)
+## VshFogGrad-exp2_abs.png
+![VshFogGrad-exp2_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-exp2_abs.png)
+## VshFogGrad-exp_abs.png
+![VshFogGrad-exp_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-exp_abs.png)
+## VshFogGrad-lin.png
+![VshFogGrad-lin.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-lin.png)
+## VshFogGrad-lin_abs.png
+![VshFogGrad-lin_abs.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Fog_param/VshFogGrad-lin_abs.png)
