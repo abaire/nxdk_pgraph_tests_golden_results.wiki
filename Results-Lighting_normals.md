@@ -56,3 +56,7 @@ Lighting_normals
 ![Nz_97-inlineelements.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_normals/Nz_97-inlineelements.png)
 ## Nz_97.png
 ![Nz_97.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_normals/Nz_97.png)
+## RotatedModelView.png
+![RotatedModelView.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_normals/RotatedModelView.png)
+## RotatedScaledModelView.png
+![RotatedScaledModelView.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Lighting_normals/RotatedScaledModelView.png)

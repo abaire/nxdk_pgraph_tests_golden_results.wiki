@@ -32,5 +32,15 @@ Alpha_func
 ![AlphaFuncNotEqual_Disabled.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaFuncNotEqual_Disabled.png)
 ## AlphaFuncNotEqual_Enabled.png
 ![AlphaFuncNotEqual_Enabled.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaFuncNotEqual_Enabled.png)
+## AlphaRampOrder_XF.png
+![AlphaRampOrder_XF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampOrder_XF.png)
+## AlphaRampOrder_XR.png
+![AlphaRampOrder_XR.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampOrder_XR.png)
+## AlphaRampOrder_XR_Steep.png
+![AlphaRampOrder_XR_Steep.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampOrder_XR_Steep.png)
+## AlphaRampOrder_YF.png
+![AlphaRampOrder_YF.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampOrder_YF.png)
+## AlphaRampOrder_YR.png
+![AlphaRampOrder_YR.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampOrder_YR.png)
 ## AlphaRampPlacement.png
 ![AlphaRampPlacement.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Alpha_func/AlphaRampPlacement.png)
